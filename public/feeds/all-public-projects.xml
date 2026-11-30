@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:31:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:50:07 +0000</lastBuildDate>
     <item>
       <title>[40] PADD - Cloud Solutions</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -126,13 +126,6 @@
       <description>Agency: ITD | Stage: UPCOMING | Type: FUTURE_SOLICITATION | Due: 2026-11-24 | Location: Idaho&lt;br&gt;Anticipated Award Date: 11/24/2026</description>
       <guid isPermaLink="false">idaho-purchasing-c09eeb809deb2f9d</guid>
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] ITB 1431 - IDPR Snow Groomers</title>
-      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: IDPR | Stage: UPCOMING | Type: ITB | Due: 2026-12-30 | Location: Idaho&lt;br&gt;Anticipated Post Date: 10/26/2026 Anticipated Close Date: 11/20/2026 Anticipated Award Date: 12/30/2026</description>
-      <guid isPermaLink="false">idaho-purchasing-7f0fb8526a24e0ac</guid>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[40] ITB 1437 - ITD One Ton Truck Upfitting</title>
@@ -287,6 +280,13 @@
       <description>Agency: IDOC | Stage: UPCOMING | Type: RFP | Due: 2026-12-22 | Location: Idaho&lt;br&gt;Post Date: 07/13/2026 Anticipated Close Date: 09/02/2026 Anticipated Award Date: 10/22/2026</description>
       <guid isPermaLink="false">idaho-purchasing-4622fe00f1aa9d2e</guid>
       <pubDate>Fri, 27 Mar 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[44] ITB 1431 - IDPR Snow Groomers</title>
+      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
+      <description>Agency: IDPR | Stage: UPCOMING | Type: ITB | Due: 2026-12-30 | Location: Idaho&lt;br&gt;Anticipated Post Date: 10/26/2026 Anticipated Close Date: 11/20/2026 Anticipated Award Date: 12/30/2026</description>
+      <guid isPermaLink="false">idaho-purchasing-7f0fb8526a24e0ac</guid>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[45] Residential Cottages Fire Suppression Systems Replacement, Idaho Educational Services for the Deaf &amp; Blind, Gooding, Idaho</title>
@@ -793,13 +793,6 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[86] Ada County Sheriff's Office Restrooms Phases 2 &amp; 3 2027</title>
-      <link>https://adacounty.bonfirehub.com/opportunities/259977</link>
-      <description>Agency: Ada County | Stage: OPEN_BID | Type: BID | Due: 2026-12-14 | Location: Ada County, Idaho&lt;br&gt;Ada County public procurement opportunity: Ada County Sheriff's Office Restrooms Phases 2 &amp; 3 2027</description>
-      <guid isPermaLink="false">ada-county-2be62fbb8c4ce90d</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[86] LABS Campus Wide Int/Ext Lighting Ugrades, Department of Health and Welfare, Boise, Idaho *NOTE BID DATE CHANGED SEE ADDENDUM 1</title>
       <link>https://dpw.idaho.gov/wp-content/uploads/2026/11/26354-Ad-Long.pdf</link>
       <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2026-12-17 | Location: Boise, Idaho&lt;br&gt;LABS Campus Wide Int/Ext Lighting Ugrades, Department of Health and Welfare, Boise, Idaho *NOTE BID DATE CHANGED SEE ADDENDUM 1</description>
@@ -910,6 +903,13 @@
       <description>Agency: City of Boise | Stage: OPEN_BID | Type: RFQ | Due: 2026-12-02 | Location: Boise, Idaho&lt;br&gt;Open The City is seeking to pre-qualify products for Aluminum Coagulants for the Phosphorus Removal Facility (PRF).</description>
       <guid isPermaLink="false">boise-3be8cd509ed33ba5</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[90] Ada County Sheriff's Office Restrooms Phases 2 &amp; 3 2027</title>
+      <link>https://adacounty.bonfirehub.com/opportunities/259977</link>
+      <description>Agency: Ada County | Stage: OPEN_BID | Type: BID | Due: 2026-12-14 | Location: Ada County, Idaho&lt;br&gt;Ada County public procurement opportunity: Ada County Sheriff's Office Restrooms Phases 2 &amp; 3 2027</description>
+      <guid isPermaLink="false">ada-county-2be62fbb8c4ce90d</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
