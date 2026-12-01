@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:44:31+00:00",
+  "generated_at": "2026-12-01T18:40:36+00:00",
   "collector_status": [
     {
       "source": "City of Boise",
@@ -31,10 +31,10 @@
     },
     {
       "source": "ACHD",
-      "status": "OK",
-      "records_seen": 1,
-      "qualifying_records": 1,
-      "note": ""
+      "status": "ERROR",
+      "records_seen": 0,
+      "qualifying_records": 0,
+      "note": "ValueError: ACHD OpenGov returned neither a public project payload nor recognized project rows"
     }
   ]
 }
