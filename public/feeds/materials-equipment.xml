@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:40:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:00:13 +0000</lastBuildDate>
     <item>
       <title>[55] PADD - Weapons &amp; Threat Detection Equipment, Services, &amp; Other Solutions</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -79,18 +79,18 @@
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[76] Annual Irrigation Supplies, FY27</title>
-      <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
-      <description>Agency: City of Boise | Stage: OPEN_BID | Type: SFB | Due: 2026-12-16 | Location: Boise, Idaho&lt;br&gt;Open Irrigation supplies for the maintenance of Park irrigation systems. Vendor to supply irrigation parts and supplies per bid specifications.</description>
-      <guid isPermaLink="false">boise-79ba78a8a3710809</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[80] Spare Inlet Pump (PRF 016)</title>
       <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
       <description>Agency: City of Boise | Stage: OPEN_BID | Type: FB- | Due: 2026-09-02 | Location: Boise, Idaho&lt;br&gt;Open Purchase of one spare inlet pump. The City of Boise has standardized to MWI Corporation for Vertical Axial Flow Pumps, under SS-2026-516.</description>
       <guid isPermaLink="false">boise-4df2f46757bb28e5</guid>
       <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[80] Annual Irrigation Supplies, FY27</title>
+      <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
+      <description>Agency: City of Boise | Stage: OPEN_BID | Type: SFB | Due: 2026-12-16 | Location: Boise, Idaho&lt;br&gt;Open Irrigation supplies for the maintenance of Park irrigation systems. Vendor to supply irrigation parts and supplies per bid specifications.</description>
+      <guid isPermaLink="false">boise-79ba78a8a3710809</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

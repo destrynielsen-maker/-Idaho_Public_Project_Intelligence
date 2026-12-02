@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:40:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:00:13 +0000</lastBuildDate>
     <item>
       <title>[45] Eames Bldg. Replace Sprinkler Piping, Idaho State University, Pocatello, Idaho **NOTE : BID DATE CHANGE SEE ADDENDUM 2</title>
       <link>https://dpw.idaho.gov/wp-content/uploads/2026/11/26230-Ad-Long.pdf</link>
@@ -16,9 +16,9 @@
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[70] Light Construction Service Contracts, State of Idaho, Southeast Region Light Construction Project Manual Addendum 1</title>
+      <title>[62] Light Construction Service Contracts, State of Idaho, Southeast Region Light Construction Project Manual Addendum 1</title>
       <link>https://dpw.idaho.gov/wp-content/uploads/2026/10/Southeast-Light-Construction-Service-Contract-Ad-Long.pdf</link>
-      <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2026-12-01 | Location: &lt;br&gt;Light Construction Service Contracts, State of Idaho, Southeast Region Light Construction Project Manual Addendum 1</description>
+      <description>Agency: Idaho Division of Public Works | Stage: CLOSED | Type: CONSTRUCTION_BID | Due: 2026-12-01 | Location: &lt;br&gt;Light Construction Service Contracts, State of Idaho, Southeast Region Light Construction Project Manual Addendum 1</description>
       <guid isPermaLink="false">dpw-bae190359d59f60f</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -79,7 +79,7 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[76] Annual Irrigation Supplies, FY27</title>
+      <title>[80] Annual Irrigation Supplies, FY27</title>
       <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
       <description>Agency: City of Boise | Stage: OPEN_BID | Type: SFB | Due: 2026-12-16 | Location: Boise, Idaho&lt;br&gt;Open Irrigation supplies for the maintenance of Park irrigation systems. Vendor to supply irrigation parts and supplies per bid specifications.</description>
       <guid isPermaLink="false">boise-79ba78a8a3710809</guid>
@@ -98,13 +98,6 @@
       <description>Agency: Idaho Division of Public Works | Stage: BID_RESULTS | Type: BID_RESULT | Due: 2026-11-20 | Location: Boise, Idaho&lt;br&gt;Bid results: Barrier Building, Inc. — $888,402; Optimum Build — $722,489; EKC — $685,484; Wright Brothers — $765,098; Lacy Mechanical — $892,000; Bobo — $864,000; Stroth General — $673,400; Alpine Construction — $798,290; Excelsior Construction — $766,900</description>
       <guid isPermaLink="false">dpw-result-a06c3020484f2b25</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[82] PRF Modular Building Site Work (PRF 014)</title>
-      <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
-      <description>Agency: City of Boise | Stage: OPEN_BID | Type: FB- | Due: 2027-01-08 | Location: Boise, Idaho&lt;br&gt;Open Site work for the installation of a new modular building, to be located near the existing Operations building on the Phosphorus Removal Facility (PRF) site.</description>
-      <guid isPermaLink="false">boise-6cba8fcb79abc13f</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[83] 2027 Tree Pruning Services</title>

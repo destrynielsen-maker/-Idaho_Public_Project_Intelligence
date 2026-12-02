@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:40:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:00:13 +0000</lastBuildDate>
     <item>
       <title>[40] PADD - Cloud Solutions</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -527,6 +527,13 @@
       <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>[65] ITB 1316 - Landscaping &amp; Snow Removal Services Chinden Campus</title>
+      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
+      <description>Agency: ADM | Stage: UPCOMING | Type: ITB | Due: 2026-12-01 | Location: Idaho&lt;br&gt;Anticipated Post Date: 12/01/2026 Anticipated Close Date: 12/30/2026 Anticipated Award Date: 01/22/2027</description>
+      <guid isPermaLink="false">idaho-purchasing-f54ee44901ff994a</guid>
+      <pubDate>Wed, 06 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[65] BOI AOC Video Wall System</title>
       <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
       <description>Agency: City of Boise | Stage: OPEN_BID | Type: RFP | Due: 2026-12-09 | Location: Boise, Idaho&lt;br&gt;Open Replace the existing Airport Operations video wall with new technology</description>
@@ -546,13 +553,6 @@
       <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2026-11-12 | Location: Twin Falls, Idaho&lt;br&gt;Food Quality Assurance Lab Fire Alarm System, Twin Falls, Idaho</description>
       <guid isPermaLink="false">dpw-e21c65ab3c24aa73</guid>
       <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[70] Light Construction Service Contracts, State of Idaho, Southeast Region Light Construction Project Manual Addendum 1</title>
-      <link>https://dpw.idaho.gov/wp-content/uploads/2026/10/Southeast-Light-Construction-Service-Contract-Ad-Long.pdf</link>
-      <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2026-12-01 | Location: &lt;br&gt;Light Construction Service Contracts, State of Idaho, Southeast Region Light Construction Project Manual Addendum 1</description>
-      <guid isPermaLink="false">dpw-bae190359d59f60f</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[70] Light Construction Service Contracts, State of Idaho, Southeast Region Light Construction Project Manual</title>
@@ -695,13 +695,6 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[73] ITB 1316 - Landscaping &amp; Snow Removal Services Chinden Campus</title>
-      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: ADM | Stage: UPCOMING | Type: ITB | Due: 2026-12-01 | Location: Idaho&lt;br&gt;Anticipated Post Date: 12/01/2026 Anticipated Close Date: 12/30/2026 Anticipated Award Date: 01/22/2027</description>
-      <guid isPermaLink="false">idaho-purchasing-f54ee44901ff994a</guid>
-      <pubDate>Wed, 06 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[75] Street Light Pole Replacement (CLP 206)</title>
       <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
       <description>Agency: City of Boise | Stage: OPEN_BID | Type: SFB | Due: 2027-01-06 | Location: Boise, Idaho&lt;br&gt;Open The work involves the removal and installation of light poles throughout the City.</description>
@@ -709,18 +702,18 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[76] Annual Irrigation Supplies, FY27</title>
-      <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
-      <description>Agency: City of Boise | Stage: OPEN_BID | Type: SFB | Due: 2026-12-16 | Location: Boise, Idaho&lt;br&gt;Open Irrigation supplies for the maintenance of Park irrigation systems. Vendor to supply irrigation parts and supplies per bid specifications.</description>
-      <guid isPermaLink="false">boise-79ba78a8a3710809</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[80] Spare Inlet Pump (PRF 016)</title>
       <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
       <description>Agency: City of Boise | Stage: OPEN_BID | Type: FB- | Due: 2026-09-02 | Location: Boise, Idaho&lt;br&gt;Open Purchase of one spare inlet pump. The City of Boise has standardized to MWI Corporation for Vertical Axial Flow Pumps, under SS-2026-516.</description>
       <guid isPermaLink="false">boise-4df2f46757bb28e5</guid>
       <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[80] Annual Irrigation Supplies, FY27</title>
+      <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
+      <description>Agency: City of Boise | Stage: OPEN_BID | Type: SFB | Due: 2026-12-16 | Location: Boise, Idaho&lt;br&gt;Open Irrigation supplies for the maintenance of Park irrigation systems. Vendor to supply irrigation parts and supplies per bid specifications.</description>
+      <guid isPermaLink="false">boise-79ba78a8a3710809</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[82] PRF Modular Building Site Work (PRF 014)</title>
