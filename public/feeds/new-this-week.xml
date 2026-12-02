@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:44:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:42:27 +0000</lastBuildDate>
     <item>
       <title>[45] Eames Bldg. Replace Sprinkler Piping, Idaho State University, Pocatello, Idaho **NOTE : BID DATE CHANGE SEE ADDENDUM 2</title>
       <link>https://dpw.idaho.gov/wp-content/uploads/2026/11/26230-Ad-Long.pdf</link>
@@ -133,6 +133,13 @@
       <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2026-12-17 | Location: Boise, Idaho&lt;br&gt;LABS Campus Wide Int/Ext Lighting Ugrades, Department of Health and Welfare, Boise, Idaho *NOTE BID DATE CHANGED SEE ADDENDUM 1</description>
       <guid isPermaLink="false">dpw-55e3ef0cebe27bd3</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[90] FY27 Residential Capital Maintenance</title>
+      <link>https://procurement.opengov.com/portal/achdidaho/projects/326547</link>
+      <description>Agency: Ada County Highway District | Stage: OPEN_BID | Type: PROCUREMENT | Due: 2026-12-16 | Location: Ada County, Idaho&lt;br&gt;Pavement rehabilitation project consisting of milling/inlaying and full roadway reconstruction of multiple residential roadways. Work includes reconstructing pedestrian ramps, curbs, gutters, sidewalks, and stormwater and potable water pipe work.</description>
+      <guid isPermaLink="false">achd-17a8c3b33d2cea1f</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
