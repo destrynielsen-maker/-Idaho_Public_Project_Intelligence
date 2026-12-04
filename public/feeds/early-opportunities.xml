@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:41:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:16:25 +0000</lastBuildDate>
     <item>
       <title>[25] RFP 717 - IDFG Website Rebuild</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -84,6 +84,13 @@
       <description>Agency: STATEWIDE | Stage: AWARDED | Type: FUTURE_SOLICITATION | Due: 2026-09-21 | Location: Idaho&lt;br&gt;Anticipated Award Date: 09/21/2026</description>
       <guid isPermaLink="false">idaho-purchasing-755743771a907629</guid>
       <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] RFP 669 - Statewide Telecommunication Services</title>
+      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
+      <description>Agency: ITS, STATEWIDE | Stage: AWARDED | Type: RFP | Due: 2026-09-30 | Location: Idaho&lt;br&gt;Post Date: 08/04/2025 Close Date: 10/10/2025 Anticipated Award Date: 08/18/2026</description>
+      <guid isPermaLink="false">idaho-purchasing-139361a2ef39839e</guid>
+      <pubDate>Tue, 07 Jan 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[25] RFP 1136 - Exam Development, delivery, and fingerprint collection</title>
@@ -203,13 +210,6 @@
       <description>Agency: STATEWIDE | Stage: AWARDED | Type: FUTURE_SOLICITATION | Due: 2026-09-11 | Location: Idaho&lt;br&gt;Anticipated Award Date: 09/11/2026</description>
       <guid isPermaLink="false">idaho-purchasing-00074b259e1c1d7b</guid>
       <pubDate>Fri, 31 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] RFP 669 - Statewide Telecommunication Services</title>
-      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: ITS, STATEWIDE | Stage: UPCOMING | Type: RFP | Due: 2026-09-30 | Location: Idaho&lt;br&gt;Post Date: 08/04/2025 Close Date: 10/10/2025 Anticipated Award Date: 08/18/2026</description>
-      <guid isPermaLink="false">idaho-purchasing-139361a2ef39839e</guid>
-      <pubDate>Tue, 07 Jan 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[40] PADD - Automotive Parts</title>
