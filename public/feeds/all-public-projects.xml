@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 18:31:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:48:53 +0000</lastBuildDate>
     <item>
       <title>[40] PADD - Cloud Solutions</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -112,13 +112,6 @@
       <description>Agency: ITD | Stage: UPCOMING | Type: ITB | Due: 2027-01-01 | Location: Idaho&lt;br&gt;Anticipated Post Date: 10/28/2026 Anticipated Close Date: 11/24/2026 Anticipated Award Date: 12/15/2026</description>
       <guid isPermaLink="false">idaho-purchasing-b195f2a087a6630b</guid>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] RFP 1396 - IDPTV Planned Giving Platform Services</title>
-      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: IPTV | Stage: UPCOMING | Type: RFP | Due: 2027-01-06 | Location: Idaho&lt;br&gt;Anticipated Post Date: 09/29/2026 Anticipated Close Date: 11/03/2026 Anticipated Award Date: 12/15/2026</description>
-      <guid isPermaLink="false">idaho-purchasing-b11303350a648129</guid>
-      <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[40] RFQ 1477 - IDOL Parking Enforcement</title>
@@ -266,6 +259,13 @@
       <description>Agency: IDPR | Stage: UPCOMING | Type: ITB | Due: 2026-12-30 | Location: Idaho&lt;br&gt;Anticipated Post Date: 10/26/2026 Anticipated Close Date: 11/20/2026 Anticipated Award Date: 12/30/2026</description>
       <guid isPermaLink="false">idaho-purchasing-7f0fb8526a24e0ac</guid>
       <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[44] RFP 1396 - IDPTV Planned Giving Platform Services</title>
+      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
+      <description>Agency: IPTV | Stage: UPCOMING | Type: RFP | Due: 2027-01-06 | Location: Idaho&lt;br&gt;Anticipated Post Date: 09/29/2026 Anticipated Close Date: 11/03/2026 Anticipated Award Date: 12/15/2026</description>
+      <guid isPermaLink="false">idaho-purchasing-b11303350a648129</guid>
+      <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[45] Residential Cottages Fire Suppression Systems Replacement, Idaho Educational Services for the Deaf &amp; Blind, Gooding, Idaho</title>
@@ -632,7 +632,7 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[75] Street Light Pole Replacement (CLP 206)</title>
+      <title>[79] Street Light Pole Replacement (CLP 206)</title>
       <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
       <description>Agency: City of Boise | Stage: OPEN_BID | Type: SFB | Due: 2027-01-06 | Location: Boise, Idaho&lt;br&gt;Open The work involves the removal and installation of light poles throughout the City.</description>
       <guid isPermaLink="false">boise-68debd54f76df7c2</guid>
