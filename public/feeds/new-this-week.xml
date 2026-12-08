@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:36:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:32:29 +0000</lastBuildDate>
     <item>
       <title>[54] Light Construction Service Contracts, State of Idaho, Southeast Region</title>
       <link>https://dpw.idaho.gov/construction/</link>
@@ -37,6 +37,13 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>[62] Janssen Engineering Bldg HVAC Ph 4, University of Idaho, Moscow, Idaho</title>
+      <link>https://dpw.idaho.gov/wp-content/uploads/2026/12/26253-Ad-Long.pdf</link>
+      <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2027-01-21 | Location: Moscow, Idaho&lt;br&gt;Janssen Engineering Bldg HVAC Ph 4, University of Idaho, Moscow, Idaho</description>
+      <guid isPermaLink="false">dpw-83de13a84417d9c0</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[65] FY27 Mid-Size Excavator</title>
       <link>https://procurement.opengov.com/portal/achdidaho/projects/322160</link>
       <description>Agency: Ada County Highway District | Stage: OPEN_BID | Type: PROCUREMENT | Due: 2026-12-16 | Location: Ada County, Idaho&lt;br&gt;The RFP seeks competitive proposals from qualified Firms to provide a mid-size excavator to perform the routine tasks of the Ada County Highway District (ACHD).</description>
@@ -49,6 +56,27 @@
       <description>Agency: Idaho Division of Public Works | Stage: BID_RESULTS | Type: BID_RESULT | Due: 2026-12-03 | Location: &lt;br&gt;Bid results: Burton Construction — $199,648; Barrier Building — $198,360; Burr Build — $196,800; McAlvain — $198,014; Starr Corp — $194,860; Veritas Facility — $191,480; Optimum Build Group — $192,400; Petersen Brothers — $198,200; JP2 Construction — $205,800; Triple G — $195,960; Andersen Construction — $203,500; Hellmann Construction — $195,620</description>
       <guid isPermaLink="false">dpw-result-807db7e2f20a78a8</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[79] FY27 Maintenance Slurry Seal</title>
+      <link>https://procurement.opengov.com/portal/achdidaho/projects/326675</link>
+      <description>Agency: Ada County Highway District | Stage: OPEN_BID | Type: PROCUREMENT | Due: 2027-01-06 | Location: Ada County, Idaho&lt;br&gt;In accordance with the plans and specifications, this work shall consist of pavement maintenance consisting of polymer-modified emulsified asphalt slurry on residential and cul-de-sac roadways in Boise and Meridian.</description>
+      <guid isPermaLink="false">achd-26c973c7fb90d501</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[79] FY27 Cul-de-Sac Repair</title>
+      <link>https://procurement.opengov.com/portal/achdidaho/projects/327268</link>
+      <description>Agency: Ada County Highway District | Stage: OPEN_BID | Type: PROCUREMENT | Due: 2027-01-06 | Location: Ada County, Idaho&lt;br&gt;In accordance with the plans and specifications, this work shall consist of improving selected cul-de-sacs identified through the ACHD’s Pavement Management Program. Project will remove damaged road surface asphalt and replace with new asphalt pavement including Cul-de-Sac and Stem roads and may include curb and sidewalk accessibility improvements.</description>
+      <guid isPermaLink="false">achd-6ee4151af5ce890c</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[79] FY27 Maintenance Crack Seal</title>
+      <link>https://procurement.opengov.com/portal/achdidaho/projects/329817</link>
+      <description>Agency: Ada County Highway District | Stage: OPEN_BID | Type: PROCUREMENT | Due: 2027-01-06 | Location: Ada County, Idaho&lt;br&gt;Preventive maintenance treatment used to seal cracks and improve roadway pavement condition, extending pavement life in Preventative Maintenance Zone 2 (Boise, Meridian, and Kuna, Idaho). The FY27 Maintenance Crack Seal project will include Crack Seal and Mastic to be applied in the areas shown on the 2027 Contractor Crack Seal Map. The 2027 Contractor Crack Seal - Mastic Only Map identifies locations where only Mastic will be applied; no Crack Seal material will be allowed at these locations.</description>
+      <guid isPermaLink="false">achd-99aaf70aa80cdb19</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[83] FY27 Traffic Poles and Mast Arms</title>
