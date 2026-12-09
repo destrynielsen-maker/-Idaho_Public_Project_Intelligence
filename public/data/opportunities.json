@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:45:59+00:00",
+  "generated_at": "2026-12-09T12:40:01+00:00",
   "opportunities": [
     {
       "id": "dpw-55e3ef0cebe27bd3",
@@ -49,7 +49,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-02T18:42:24+00:00",
-      "last_seen": "2026-12-09T06:45:59+00:00"
+      "last_seen": "2026-12-09T12:40:01+00:00"
     },
     {
       "id": "ada-county-2be62fbb8c4ce90d",
@@ -74,7 +74,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-05T20:11:16+00:00",
-      "last_seen": "2026-12-09T06:45:59+00:00"
+      "last_seen": "2026-12-09T12:40:01+00:00"
     },
     {
       "id": "boise-3be8cd509ed33ba5",
@@ -442,14 +442,14 @@
       "updated_date": "",
       "status": "OPEN",
       "url": "https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise",
-      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23CBiaykRns8w4taiIDjV8059msf%2Fgy4wp%2BY9Wr5OocMTVcvbUfe4gua%2BJFclzyey6n2CHTOtfRWwW2U1m7EVBXzc8Hqv%2BZZ0uzBXUiJ%2FuZd83Nmhq6RTDlDOH6AX6mJeK%2BtqNy%2BHJCgmrnz5nWaqEjFwzDcPlC4WgVg%3D%3D&tmstmp=1796798759511",
+      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23CM2eC5O1DlHCeXt3Mi7CbslWvPniuyhlSYWUOxT7DdRO9MVeQMmH%2Bf4YqbqdEm6BOThLg1JBih7EiuAgcPIP4G52KNZLGOgQmKSpHMxKC2H%2FC25XWZBxbFd79lyt0aVF101nZhTnCH6EyC0IGdOa%2Fj32sQUAwKo9Kg%3D%3D&tmstmp=1796820001378",
       "contact": "rgould@cityofboise.org, tleatham@cityofboise.org",
       "category": "BUILDING",
       "score": 86,
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-24T18:31:57+00:00",
-      "last_seen": "2026-12-09T06:45:59+00:00"
+      "last_seen": "2026-12-09T12:40:01+00:00"
     },
     {
       "id": "dpw-ed85b483f242dfdf",
@@ -499,7 +499,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-02T06:50:18+00:00",
-      "last_seen": "2026-12-09T06:45:59+00:00"
+      "last_seen": "2026-12-09T12:40:01+00:00"
     },
     {
       "id": "achd-fc286383859998a4",
@@ -524,7 +524,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-02T06:50:18+00:00",
-      "last_seen": "2026-12-09T06:45:59+00:00"
+      "last_seen": "2026-12-09T12:40:01+00:00"
     },
     {
       "id": "achd-ea594fe58e5f821a",
@@ -1612,14 +1612,14 @@
       "updated_date": "",
       "status": "OPEN",
       "url": "https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise",
-      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23CJySzswWkfOpLP98GGG2J3mr9ySIddhoRT7lrLu19MxoDrLIbAh5MFSEJubBF2jbX1HRZckj9c24nsQwyeD3gV3rSYaLa34MS9QfXXBkvSZrdWvlE0XJErqD%2FhFQZC5tsZRw1nBaCcCE3ARKxafZQYr%2BHeAjgINvpQ%3D%3D&tmstmp=1796798759513",
+      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23COCu2HZdBaqNxubIO5vFJD6bxiNmJ8kgPqsHnEnuv6PfasopyQsUX7uwD%2BvuE9NdQ8M79o94QB6bnppJjTD2Sh9uiRjT%2FFsdz%2FK1A9JlMOWSh4p8El9XRq4mK4rnXJ5TAUKFNOF6vWyCEu59J5zv5E99X9bSFcZY8g%3D%3D&tmstmp=1796820001379",
       "contact": "mharvey@cityofboise.org",
       "category": "MATERIALS_EQUIPMENT",
       "score": 80,
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-25T12:36:12+00:00",
-      "last_seen": "2026-12-09T06:45:59+00:00"
+      "last_seen": "2026-12-09T12:40:01+00:00"
     },
     {
       "id": "boise-4df2f46757bb28e5",
@@ -1669,7 +1669,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-08T18:32:26+00:00",
-      "last_seen": "2026-12-09T06:45:59+00:00"
+      "last_seen": "2026-12-09T12:40:01+00:00"
     },
     {
       "id": "achd-6ee4151af5ce890c",
@@ -1694,7 +1694,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-08T18:32:26+00:00",
-      "last_seen": "2026-12-09T06:45:59+00:00"
+      "last_seen": "2026-12-09T12:40:01+00:00"
     },
     {
       "id": "achd-26c973c7fb90d501",
@@ -1719,7 +1719,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-08T18:32:26+00:00",
-      "last_seen": "2026-12-09T06:45:59+00:00"
+      "last_seen": "2026-12-09T12:40:01+00:00"
     },
     {
       "id": "boise-68debd54f76df7c2",
@@ -1737,14 +1737,14 @@
       "updated_date": "",
       "status": "OPEN",
       "url": "https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise",
-      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23CCYrQPKAxaJEye6EqQ8JZtQ4c%2FUWp4mxcq%2BaM4OFECg97P2BeFJtrBsimoKozifV4wm5q66U4WwtB%2BmKU4F9CTVaflZv63%2BVP0K2UbJFmN1joXxqVbs9%2FrTE1G545PKcH5VQF621OoB5XvKeXzdRQ%2B4PweEQwwCcsA%3D%3D&tmstmp=1796798759512",
+      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23CDlXp8eM2Q4Q6bLSBYJjaMQDWfW%2FykkbH2vH96JLDwsMEBRfVV4zREQS%2FDvX0ujQNC83tRUQ%2BDxl0OxFG2UOAh%2B6wupLtiBznaP5fy0MlhBR%2BRYndTANRK0NdFgVv9rTOXLNaUpSi03UZHUc65GlCrWK4DZYo2oGaw%3D%3D&tmstmp=1796820001379",
       "contact": "rgould@cityofboise.org, tleatham@cityofboise.org",
       "category": "CIVIL",
       "score": 79,
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-28T00:44:29+00:00",
-      "last_seen": "2026-12-09T06:45:59+00:00"
+      "last_seen": "2026-12-09T12:40:01+00:00"
     },
     {
       "id": "dpw-result-807db7e2f20a78a8",
@@ -2801,7 +2801,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-12T20:16:07+00:00",
-      "last_seen": "2026-12-09T06:45:59+00:00"
+      "last_seen": "2026-12-09T12:40:01+00:00"
     },
     {
       "id": "ada-county-6f425419c3e4b303",
@@ -2826,7 +2826,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-17T21:12:10+00:00",
-      "last_seen": "2026-12-09T06:45:59+00:00"
+      "last_seen": "2026-12-09T12:40:01+00:00"
     },
     {
       "id": "achd-a00a4bab8ff3762f",
@@ -2851,7 +2851,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-02T06:50:18+00:00",
-      "last_seen": "2026-12-09T06:45:59+00:00"
+      "last_seen": "2026-12-09T12:40:01+00:00"
     },
     {
       "id": "boise-2165b6e19c9ba97b",
@@ -2869,14 +2869,14 @@
       "updated_date": "",
       "status": "OPEN",
       "url": "https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise",
-      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23CKzbZNuF39mMbutpAwkcqOKDaH7wYZuTnigNzHMAcEybKtMTqhWhxsS%2Bu5XBBRZHsgKVOU2tEbWWhFn%2FpWcxrGJsn%2FcJ5kewullVtCQHeZBOXbidqEKsjImY9%2FzTqttVDgHV%2BqJqMa6nCxoolI40aSzWSjsA1KL6aw%3D%3D&tmstmp=1796798759514",
+      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23CGEj5%2Fw8v2MmAx89g8cgjE89JYppGmdutJCYerYhLlEqmqHGq6oVwp3m8whYqVNmxESTnA4KizExw7f1FO9oLFRH2JOZDLyphRu2U9IPaGT%2BXLwafh8H8likkEynyRv%2BBZwYQeoDAoaoJqDA3xBc%2BlQQG3iW8vCzXQ%3D%3D&tmstmp=1796820001381",
       "contact": "mharvey@cityofboise.org",
       "category": "OTHER",
       "score": 65,
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-16T07:01:59+00:00",
-      "last_seen": "2026-12-09T06:45:59+00:00"
+      "last_seen": "2026-12-09T12:40:01+00:00"
     },
     {
       "id": "boise-e27e3bae8cd95701",
@@ -2894,14 +2894,14 @@
       "updated_date": "",
       "status": "OPEN",
       "url": "https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise",
-      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23CGLGgdqNbbKNyAArXzg%2FrWlLH0JLf51X%2B2rcALTs0GFDKYy07OTKCye%2BpTtP1jXciV1XbJYdXC1oIF%2FwAYxmbdxMbQe9G4Ae9CSoPY%2FXtgQeQFAtKo8ie2RxdXhQGly04uQd6I13yivFmYQfbCaZ2S%2Brau6VeRpzMA%3D%3D&tmstmp=1796798759513",
+      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23COKgjhPGwq8Bvk60mzRSJuVw3AiOYVw%2F9BpvyBMx2ai2PNNc2kDlbx0DtbdkmP9Qd0jdwKkrDLpJJ2vTTOvwP4PV%2FBkAfe07KqCRaLUBeEHmAgs%2BGvU310x%2BlJA0x6zlgRY5ehGWBXzIii0gpe8pzV46Kic%2BOCba6A%3D%3D&tmstmp=1796820001380",
       "contact": "shitchcock@cityofboise.org",
       "category": "OTHER",
       "score": 65,
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-10-21T12:10:43+00:00",
-      "last_seen": "2026-12-09T06:45:59+00:00"
+      "last_seen": "2026-12-09T12:40:01+00:00"
     },
     {
       "id": "idaho-purchasing-f54ee44901ff994a",
