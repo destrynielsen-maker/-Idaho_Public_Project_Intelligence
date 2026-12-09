@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-09T12:40:01+00:00",
+  "generated_at": "2026-12-09T18:34:13+00:00",
   "collector_status": [
     {
       "source": "City of Boise",
       "status": "OK",
-      "records_seen": 5,
-      "qualifying_records": 5,
+      "records_seen": 3,
+      "qualifying_records": 3,
       "note": ""
     },
     {
       "source": "Idaho DPW",
-      "status": "ERROR",
-      "records_seen": 0,
-      "qualifying_records": 0,
-      "note": "ConnectTimeout: HTTPSConnectionPool(host='dpw.idaho.gov', port=443): Max retries exceeded with url: /construction/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dpw.idaho.gov', port=443) at 0x7dbbd3580140>, 'Connection to dpw.idaho.gov timed out. (connect timeout=35)'))"
+      "status": "OK",
+      "records_seen": 102,
+      "qualifying_records": 102,
+      "note": ""
     },
     {
       "source": "Idaho Purchasing",
-      "status": "ERROR",
-      "records_seen": 0,
-      "qualifying_records": 0,
-      "note": "ConnectTimeout: HTTPSConnectionPool(host='purchasing.idaho.gov', port=443): Max retries exceeded with url: /open-and-future-solicitations/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='purchasing.idaho.gov', port=443) at 0x7dbbd3581070>, 'Connection to purchasing.idaho.gov timed out. (connect timeout=35)'))"
+      "status": "OK",
+      "records_seen": 51,
+      "qualifying_records": 51,
+      "note": ""
     },
     {
       "source": "Ada County",
