@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:32:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:45:50 +0000</lastBuildDate>
     <item>
       <title>[40] PADD - Cloud Solutions</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -140,13 +140,6 @@
       <description>Agency: ITD | Stage: UPCOMING | Type: ITB | Due: 2027-01-01 | Location: Idaho&lt;br&gt;Anticipated Post Date: 10/28/2026 Anticipated Close Date: 11/24/2026 Anticipated Award Date: 12/15/2026</description>
       <guid isPermaLink="false">idaho-purchasing-b195f2a087a6630b</guid>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] RFQ 1477 - IDOL Parking Enforcement</title>
-      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: LABOR | Stage: UPCOMING | Type: RFQ | Due: 2027-01-08 | Location: Idaho&lt;br&gt;Anticipated Post Date: 12/01/2026 Anticipated Close Date: 12/15/2026 Anticipated Award Date: 12/26/2026</description>
-      <guid isPermaLink="false">idaho-purchasing-e0eb480316ef8d93</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[40] ITB 1405 - IDVS Janitorial Services Pocatello</title>
@@ -289,6 +282,13 @@
       <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>[44] RFQ 1477 - IDOL Parking Enforcement</title>
+      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
+      <description>Agency: LABOR | Stage: UPCOMING | Type: RFQ | Due: 2027-01-08 | Location: Idaho&lt;br&gt;Anticipated Post Date: 12/01/2026 Anticipated Close Date: 12/15/2026 Anticipated Award Date: 12/26/2026</description>
+      <guid isPermaLink="false">idaho-purchasing-e0eb480316ef8d93</guid>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[45] Residential Cottages Fire Suppression Systems Replacement, Idaho Educational Services for the Deaf &amp; Blind, Gooding, Idaho</title>
       <link>https://dpw.idaho.gov/wp-content/uploads/2026/10/26111-RE-BID-3-Ad-Long.pdf</link>
       <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2026-10-27 | Location: Gooding, Idaho&lt;br&gt;Residential Cottages Fire Suppression Systems Replacement, Idaho Educational Services for the Deaf &amp; Blind, Gooding, Idaho</description>
@@ -301,13 +301,6 @@
       <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2026-12-01 | Location: Pocatello, Idaho&lt;br&gt;Eames Bldg. Replace Sprinkler Piping, Idaho State University, Pocatello, Idaho</description>
       <guid isPermaLink="false">dpw-5d1bf1b6360494cc</guid>
       <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[45] Eames Bldg. Replace Sprinkler Piping, Idaho State University, Pocatello, Idaho **NOTE : BID DATE CHANGE SEE ADDENDUM 2</title>
-      <link>https://dpw.idaho.gov/wp-content/uploads/2026/11/26230-Ad-Long.pdf</link>
-      <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2026-12-08 | Location: Pocatello, Idaho&lt;br&gt;Eames Bldg. Replace Sprinkler Piping, Idaho State University, Pocatello, Idaho **NOTE : BID DATE CHANGE SEE ADDENDUM 2</description>
-      <guid isPermaLink="false">dpw-ece84c28040bbdb2</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[48] PADD - Drugs of Abuse Testing Products &amp; Laboratory Services</title>
@@ -681,13 +674,6 @@
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[82] PRF Modular Building Site Work (PRF 014)</title>
-      <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
-      <description>Agency: City of Boise | Stage: OPEN_BID | Type: FB- | Due: 2027-01-08 | Location: Boise, Idaho&lt;br&gt;Open Site work for the installation of a new modular building, to be located near the existing Operations building on the Phosphorus Removal Facility (PRF) site.</description>
-      <guid isPermaLink="false">boise-6cba8fcb79abc13f</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[82] Pioneer Hall Film Program Space Remodel, Boise State University, Boise, Idaho</title>
       <link>https://dpw.idaho.gov/wp-content/uploads/2026/10/25199-Ad-Long.pdf</link>
       <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2027-01-20 | Location: Boise, Idaho&lt;br&gt;Pioneer Hall Film Program Space Remodel, Boise State University, Boise, Idaho</description>
@@ -770,6 +756,13 @@
       <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2026-12-17 | Location: Boise, Idaho&lt;br&gt;LABS Campus Wide Int/Ext Lighting Ugrades, Department of Health and Welfare, Boise, Idaho</description>
       <guid isPermaLink="false">dpw-ed85b483f242dfdf</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[86] PRF Modular Building Site Work (PRF 014)</title>
+      <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
+      <description>Agency: City of Boise | Stage: OPEN_BID | Type: FB- | Due: 2027-01-08 | Location: Boise, Idaho&lt;br&gt;Open Site work for the installation of a new modular building, to be located near the existing Operations building on the Phosphorus Removal Facility (PRF) site.</description>
+      <guid isPermaLink="false">boise-6cba8fcb79abc13f</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[90] Sewer Extension Redesign Gowen Service District CSP 1213</title>

@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:32:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:45:50 +0000</lastBuildDate>
     <item>
       <title>[62] Janssen Engineering Bldg HVAC Ph 4, University of Idaho, Moscow, Idaho</title>
       <link>https://dpw.idaho.gov/wp-content/uploads/2026/12/26253-Ad-Long.pdf</link>
@@ -107,13 +107,6 @@
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[82] PRF Modular Building Site Work (PRF 014)</title>
-      <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
-      <description>Agency: City of Boise | Stage: OPEN_BID | Type: FB- | Due: 2027-01-08 | Location: Boise, Idaho&lt;br&gt;Open Site work for the installation of a new modular building, to be located near the existing Operations building on the Phosphorus Removal Facility (PRF) site.</description>
-      <guid isPermaLink="false">boise-6cba8fcb79abc13f</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[82] Pioneer Hall Film Program Space Remodel, Boise State University, Boise, Idaho</title>
       <link>https://dpw.idaho.gov/wp-content/uploads/2026/10/25199-Ad-Long.pdf</link>
       <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2027-01-20 | Location: Boise, Idaho&lt;br&gt;Pioneer Hall Film Program Space Remodel, Boise State University, Boise, Idaho</description>
@@ -126,6 +119,13 @@
       <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2026-12-17 | Location: Boise, Idaho&lt;br&gt;LABS Campus Wide Int/Ext Lighting Ugrades, Department of Health and Welfare, Boise, Idaho</description>
       <guid isPermaLink="false">dpw-ed85b483f242dfdf</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[86] PRF Modular Building Site Work (PRF 014)</title>
+      <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
+      <description>Agency: City of Boise | Stage: OPEN_BID | Type: FB- | Due: 2027-01-08 | Location: Boise, Idaho&lt;br&gt;Open Site work for the installation of a new modular building, to be located near the existing Operations building on the Phosphorus Removal Facility (PRF) site.</description>
+      <guid isPermaLink="false">boise-6cba8fcb79abc13f</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[90] Sewer Extension Redesign Gowen Service District CSP 1213</title>
