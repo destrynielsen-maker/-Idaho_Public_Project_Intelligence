@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:34:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:54:06 +0000</lastBuildDate>
     <item>
       <title>[25] RFP 717 - IDFG Website Rebuild</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -177,13 +177,6 @@
       <pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[29] ITB 1429 - AGRI Temporary Staffing Services</title>
-      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: AGRI | Stage: AWARDED | Type: ITB | Due: 2026-12-24 | Location: Idaho&lt;br&gt;Anticipated Post Date: 10/20/2026 Anticipated Close Date: 11/16/2026 Anticipated Award Date: 12/07/2026</description>
-      <guid isPermaLink="false">idaho-purchasing-6571a37e9436757b</guid>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[33] PADD - Strategic Management Consulting Services</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
       <description>Agency: DHW | Stage: AWARDED | Type: FUTURE_SOLICITATION | Due: 2026-10-05 | Location: Idaho&lt;br&gt;Anticipated Award Date: 09/15/2026</description>
@@ -196,6 +189,13 @@
       <description>Agency: IDOC | Stage: AWARDED | Type: FUTURE_SOLICITATION | Due: 2026-10-13 | Location: Idaho&lt;br&gt;Anticipated Award Date: 10/13/2026</description>
       <guid isPermaLink="false">idaho-purchasing-e273dfa1fc5b9f3e</guid>
       <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[33] ITB 1429 - AGRI Temporary Staffing Services</title>
+      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
+      <description>Agency: AGRI | Stage: AWARDED | Type: ITB | Due: 2026-12-24 | Location: Idaho&lt;br&gt;Anticipated Post Date: 10/20/2026 Anticipated Close Date: 11/16/2026 Anticipated Award Date: 12/07/2026</description>
+      <guid isPermaLink="false">idaho-purchasing-6571a37e9436757b</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[40] PADD - Cloud Solutions</title>
@@ -548,6 +548,13 @@
       <pubDate>Fri, 24 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>[50] ITB 1412 - Statewide Envelopes</title>
+      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
+      <description>Agency: STATEWIDE | Stage: AWARDED | Type: ITB | Due: 2026-12-09 | Location: Idaho&lt;br&gt;Post Date: 09/24/2026 Closed Date: 10/28/2026 Awarded Date: 11/17/2026</description>
+      <guid isPermaLink="false">idaho-purchasing-e0aa926b8c3a96f9</guid>
+      <pubDate>Tue, 18 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[55] PADD - Weapons &amp; Threat Detection Equipment, Services, &amp; Other Solutions</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
       <description>Agency: ITS | Stage: UPCOMING | Type: FUTURE_SOLICITATION | Due: 2026-07-16 | Location: Idaho&lt;br&gt;Anticipated Award Date: 07/16/2026</description>
@@ -602,13 +609,6 @@
       <description>Agency: ITD | Stage: UPCOMING | Type: FUTURE_SOLICITATION | Due: 2026-11-24 | Location: Idaho&lt;br&gt;Anticipated Award Date: 11/24/2026</description>
       <guid isPermaLink="false">idaho-purchasing-f52bbcd2b94707d3</guid>
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[58] ITB 1412 - Statewide Envelopes</title>
-      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: STATEWIDE | Stage: AWARDED | Type: ITB | Due: 2026-12-09 | Location: Idaho&lt;br&gt;Post Date: 09/24/2026 Closed Date: 10/28/2026 Awarded Date: 11/17/2026</description>
-      <guid isPermaLink="false">idaho-purchasing-e0aa926b8c3a96f9</guid>
-      <pubDate>Tue, 18 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[58] ITB 1445 - IDVS Broadcast TV Services</title>

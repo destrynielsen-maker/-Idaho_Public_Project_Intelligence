@@ -7,27 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:34:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:54:06 +0000</lastBuildDate>
     <item>
       <title>[48] RFP 1301 - IDOC Medical Services</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
       <description>Agency: IDOC | Stage: UPCOMING | Type: RFP | Due: 2026-12-22 | Location: Idaho&lt;br&gt;Post Date: 07/13/2026 Anticipated Close Date: 09/02/2026 Anticipated Award Date: 10/22/2026</description>
       <guid isPermaLink="false">idaho-purchasing-4622fe00f1aa9d2e</guid>
       <pubDate>Fri, 27 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[65] BOI AOC Video Wall System</title>
-      <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
-      <description>Agency: City of Boise | Stage: OPEN_BID | Type: RFP | Due: 2026-12-09 | Location: Boise, Idaho&lt;br&gt;Open Replace the existing Airport Operations video wall with new technology</description>
-      <guid isPermaLink="false">boise-e27e3bae8cd95701</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[65] Golf Course: Purchase of Fertilizer, Seed, and Other Landscape Chemicals</title>
-      <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
-      <description>Agency: City of Boise | Stage: OPEN_BID | Type: FB- | Due: 2026-12-09 | Location: Boise, Idaho&lt;br&gt;Open Purchase of fertilizer, herbicide, insecticide, seed and other landscape chemicals on an as needed basis for use on City owned golf courses.</description>
-      <guid isPermaLink="false">boise-2165b6e19c9ba97b</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[65] FY27 Mid-Size Excavator</title>
