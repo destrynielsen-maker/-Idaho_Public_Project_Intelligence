@@ -45,3 +45,28 @@ if(fs.existsSync(path.join(root,'docs/app.js'))){
 console.log('Record safety, full field rendering, provenance labels and pagination: PASS');
 
 assert.ok(!api.publicText('Evidence https://example.com/?AuthToken=private in text').includes('private'));
+
+const dashboardSource=fs.readFileSync(path.join(root,'src/idaho_public_projects/dashboard.py'),'utf8');
+const bidStart=dashboardSource.indexOf('function bidCents(value){');
+const bidEnd=dashboardSource.indexOf('function renderSummary(rows){');
+assert.ok(bidStart>=0 && bidEnd>bidStart,'Bid summary functions must be present in the dashboard');
+const bidSummary=vm.runInNewContext(dashboardSource.slice(bidStart,bidEnd)+'\nsubmittedBidSummary;');
+const bid=(solicitation,amount,bidders=[amount],extra={})=>({
+  source:'Idaho DPW',stage:'BID_RESULTS',agency:'Idaho DPW',
+  solicitation_number:solicitation,estimated_value:amount,
+  bidders:bidders.map(base_bid=>({base_bid})),...extra
+});
+const comparable=bidSummary([
+  bid('26009',10.25,[12.5,'10.25']),
+  bid(' 26009 ',10.25),
+  bid('zero-bid',0),
+  bid('unreconciled',25,[20]),
+  bid('unknown',null,[8]),
+  bid('no-number',15,[],{solicitation_number:''}),
+  bid('other-source',50,[50],{source:'Ada County'}),
+  bid('awarded',50,[50],{stage:'AWARDED'}),
+  bid('conflicting',20),
+  bid('conflicting',21)
+]);
+assert.equal(comparable.count,2);
+assert.equal(comparable.cents,1025);
