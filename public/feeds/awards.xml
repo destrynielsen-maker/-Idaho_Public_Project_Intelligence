@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:36:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:53:17 +0000</lastBuildDate>
     <item>
       <title>[25] RFP 717 - IDFG Website Rebuild</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -231,6 +231,13 @@
       <description>Agency: Idaho Division of Public Works | Stage: BID_RESULTS | Type: BID_RESULT | Due: 2026-10-27 | Location: Gooding, Idaho&lt;br&gt;Bid results: Leverage General — $331,455; Petersen Brothers — $449,500; Quality Contractors — $450,000</description>
       <guid isPermaLink="false">dpw-result-b46eaa8d8c91f2cf</guid>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[29] RFP 1396 - IDPTV Planned Giving Platform Services</title>
+      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
+      <description>Agency: IPTV | Stage: AWARDED | Type: RFP | Due: 2027-01-06 | Location: Idaho&lt;br&gt;Anticipated Post Date: 09/29/2026 Anticipated Close Date: 11/03/2026 Anticipated Award Date: 12/15/2026</description>
+      <guid isPermaLink="false">idaho-purchasing-b11303350a648129</guid>
+      <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[33] PADD - Strategic Management Consulting Services</title>

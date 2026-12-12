@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:36:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:53:17 +0000</lastBuildDate>
     <item>
       <title>[25] RFP 717 - IDFG Website Rebuild</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -175,6 +175,13 @@
       <description>Agency: ISHS | Stage: AWARDED | Type: ITB | Due: 2027-02-01 | Location: Idaho&lt;br&gt;Posted Date: 05/19/2026 Closed Date: 06/25/2026 Awarded Date: 08/25/2026</description>
       <guid isPermaLink="false">idaho-purchasing-f5a351fce50d3935</guid>
       <pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[29] RFP 1396 - IDPTV Planned Giving Platform Services</title>
+      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
+      <description>Agency: IPTV | Stage: AWARDED | Type: RFP | Due: 2027-01-06 | Location: Idaho&lt;br&gt;Anticipated Post Date: 09/29/2026 Anticipated Close Date: 11/03/2026 Anticipated Award Date: 12/15/2026</description>
+      <guid isPermaLink="false">idaho-purchasing-b11303350a648129</guid>
+      <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[33] PADD - Strategic Management Consulting Services</title>
@@ -497,13 +504,6 @@
       <description>Agency: IDPR | Stage: UPCOMING | Type: ITB | Due: 2026-12-30 | Location: Idaho&lt;br&gt;Anticipated Post Date: 10/26/2026 Anticipated Close Date: 11/20/2026 Anticipated Award Date: 12/30/2026</description>
       <guid isPermaLink="false">idaho-purchasing-7f0fb8526a24e0ac</guid>
       <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[44] RFP 1396 - IDPTV Planned Giving Platform Services</title>
-      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: IPTV | Stage: UPCOMING | Type: RFP | Due: 2027-01-06 | Location: Idaho&lt;br&gt;Anticipated Post Date: 09/29/2026 Anticipated Close Date: 11/03/2026 Anticipated Award Date: 12/15/2026</description>
-      <guid isPermaLink="false">idaho-purchasing-b11303350a648129</guid>
-      <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[44] RFQ 1477 - IDOL Parking Enforcement</title>
