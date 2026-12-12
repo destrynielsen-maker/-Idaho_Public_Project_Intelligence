@@ -439,8 +439,8 @@ function render(){
     ${resultCell('Posted',dateCell(r.posted_date,postedEvidence(r)),'date')}
     ${resultCell('Agency',`${esc(r.agency||'—')}<small>${esc(r.source||'')}</small>`)}
     ${resultCell('Project / Location',`${projectTitleHtml(r)}<div>${esc(r.location||'')}</div><div class="desc">${esc((r.description||'').slice(0,220))}</div>`,'project')}
-    ${resultCell('Stage',`<span class="badge">${esc(r.stage||'—')}</span><small>${esc(stageEvidence(r)||r.status||'')}</small>`)}
-    ${resultCell('Type',esc(r.solicitation_type||'—'))}
+    ${resultCell('Stage',`<span class="badge">${esc(String(r.stage||'—').replaceAll('_',' '))}</span><small>${esc(stageEvidence(r)||r.status||'')}</small>`)}
+    ${resultCell('Type',esc(String(r.solicitation_type||'—').replaceAll('_',' ')))}
     ${resultCell('Number',esc(r.solicitation_number||'—'))}
     ${resultCell('Category',esc(r.category||'—'))}
     ${resultCell('Reported amount',`${money(r.estimated_value)}<small>${esc(amountEvidence(r))}</small>`,'money')}
