@@ -11,86 +11,237 @@ HTML = r'''<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Idaho Public Project Intelligence</title>
+<meta name="color-scheme" content="light dark">
+<script>
+try {
+  const saved=localStorage.getItem('idaho-public-projects-appearance');
+  if(['light','dark','system'].includes(saved)) document.documentElement.dataset.theme=saved;
+} catch (_) {}
+</script>
 <style>
-:root{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172033;background:#f5f7fb;--ink:#172033;--muted:#667085;--line:#e1e6ef;--blue:#175cd3;--green:#067647;--red:#b42318}
-*{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:var(--ink)}
-header{background:#172033;color:#fff;padding:28px max(20px,calc((100vw - 1580px)/2))}header h1{margin:0 0 6px;font-size:28px}header p{margin:0;opacity:.82}
-main{max-width:1580px;margin:0 auto;padding:22px}.cards{display:grid;grid-template-columns:repeat(5,minmax(150px,1fr));gap:12px;margin-bottom:18px}.card,.panel{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 2px rgba(0,0,0,.03)}.card{padding:16px}.label{color:var(--muted);font-size:13px}.value{font-size:25px;font-weight:700;margin-top:6px}
-.panel{padding:16px;margin-bottom:16px}.panel-title{display:flex;justify-content:space-between;gap:12px;align-items:end;flex-wrap:wrap;margin-bottom:10px}.muted{color:var(--muted)}
-.filters{display:grid;grid-template-columns:2fr repeat(5,minmax(120px,.8fr));gap:10px}.date-filters{display:grid;grid-template-columns:1fr 1fr 1fr 1fr auto;gap:10px;margin-top:10px}input,select,button{width:100%;padding:9px 10px;border:1px solid #cfd6e2;border-radius:8px;background:#fff;color:var(--ink);font:inherit}button{cursor:pointer;width:auto;white-space:nowrap}button:hover{background:#f8fafc}
-.feeds{display:flex;flex-wrap:wrap;gap:8px}.feeds a{text-decoration:none;border:1px solid #cfd6e2;border-radius:999px;padding:7px 11px;color:var(--ink);background:#fff}.feeds a:hover{border-color:#98a2b3}
-.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:10px}table{width:100%;border-collapse:collapse;font-size:13px;min-width:1550px}th{position:sticky;top:0;background:#f8fafc;text-align:left;color:var(--muted);border-bottom:1px solid #dfe5ee;padding:10px 8px;white-space:nowrap;z-index:1}th.sortable{cursor:pointer;user-select:none}th.sortable:hover{color:var(--ink);background:#eef2f7}th.sortable.active{color:var(--ink)}.sort-arrow{display:inline-block;width:14px;margin-left:4px;color:#98a2b3}th.sortable.active .sort-arrow{color:var(--blue)}td{padding:10px 8px;border-bottom:1px solid #edf0f5;vertical-align:top}td.score,td.money,td.date,td.num{white-space:nowrap}.score strong{font-size:15px}.badge{display:inline-block;padding:3px 7px;border-radius:999px;background:#eef2f7;font-size:11px;font-weight:600;white-space:nowrap}.project{min-width:330px}.project a{font-weight:700}.desc{max-width:470px;margin-top:3px;color:var(--muted)}a{color:var(--blue)}.result-count{font-weight:600}.empty{padding:28px;text-align:center;color:var(--muted)}
-@media(max-width:1050px){.cards{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:1fr 1fr 1fr}.date-filters{grid-template-columns:1fr 1fr}}
-@media(max-width:620px){main{padding:12px}.cards,.filters,.date-filters{grid-template-columns:1fr}.date-filters button{width:100%}}
-.pagination{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin-top:1rem}.pagination button,.pagination select{width:auto;min-height:44px}.pagination button:disabled{opacity:.45}.record-detail-link{display:block;margin-top:.4rem}.evidence-kind{display:block;font-size:12px;color:var(--muted)}
+:root {
+  color-scheme: light dark;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --page: light-dark(#f5f7fb, #151b27);
+  --panel: light-dark(#fff, #1c2636);
+  --alternate: light-dark(#f0f4f9, #243145);
+  --ink: light-dark(#172033, #eef3fa);
+  --muted: light-dark(#52627a, #b8c5d8);
+  --line: light-dark(#d9e1ed, #42516a);
+  --blue: light-dark(#164fb3, #a9ccff);
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--page); color: var(--ink); }
+header {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
+  gap: .375rem 1rem; padding: .625rem max(.75rem, calc((100% - 1540px) / 2));
+  background: var(--panel); border-bottom: 1px solid var(--line);
+}
+header h1 { margin: 0; font-size: clamp(1.1rem, 3vw, 1.5rem); }
+header p { margin: .125rem 0 0; color: var(--muted); font-size: .875rem; }
+.appearance-control { display: flex; align-items: center; gap: .375rem; }
+main { max-width: 1564px; margin: 0 auto; padding: .75rem; }
+.panel { min-width: 0; padding: .75rem; margin-bottom: .625rem; border: 1px solid var(--line); border-radius: .625rem; background: var(--panel); }
+.muted { color: var(--muted); }
+a { color: var(--blue); text-underline-offset: .15em; overflow-wrap: anywhere; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+input, select, button {
+  min-height: 44px; min-width: 0; max-width: 100%; padding: .45rem .55rem; font: inherit;
+  border: 1px solid var(--line); border-radius: .5rem; background: var(--panel); color: var(--ink);
+}
+button { width: auto; cursor: pointer; font-weight: 600; }
+:is(button, select):not(:disabled):hover { background: var(--alternate); }
+button:disabled { cursor: default; opacity: .6; }
+.record-toolbar, .result-heading { display: flex; align-items: baseline; gap: .375rem .75rem; flex-wrap: wrap; }
+.record-toolbar { margin-bottom: .375rem; }
+.record-toolbar h2, .result-heading h2 { margin: 0; font-size: 1.125rem; }
+.record-toolbar h2 { margin-right: auto; }
+.filters, .date-filters { display: grid; gap: .375rem .5rem; align-items: end; }
+.filters { grid-template-columns: minmax(10rem, 1.55fr) repeat(5, minmax(0, 1fr)); }
+.date-filters { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.filters label, .date-filters label { display: grid; min-width: 0; gap: .125rem; font-size: .875rem; }
+.filters input, .filters select, .date-filters input, .date-filters select { width: 100%; }
+.advanced { margin-block: .375rem; }
+.advanced summary, .dashboard-secondary summary { min-height: 44px; padding: .625rem; cursor: pointer; font-weight: 650; }
+.inventory-line, #active-filters, .summary-context { margin: .375rem 0; color: var(--muted); font-size: .875rem; }
+.cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(12rem, 1.65fr); gap: .375rem; }
+.card { min-width: 0; padding: .375rem .625rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--alternate); }
+.label, .card p { color: var(--muted); font-size: .8rem; }
+.card p { margin: 0; }
+.value { font-size: 1.2rem; font-weight: 700; overflow-wrap: anywhere; }
+.result-heading .result-count { font-size: .875rem; }
+.mobile-sort { display: none; }
+.table-wrap { overflow: auto; max-width: 100%; border: 1px solid var(--line); border-radius: .5rem; margin-top: .375rem; }
+table { width: 100%; border-collapse: collapse; font-size: .875rem; }
+th, td { padding: .375rem .5rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { white-space: nowrap; background: var(--alternate); color: var(--muted); }
+th button { min-height: 44px; background: transparent; border: 0; white-space: nowrap; }
+th[aria-sort="ascending"] button, th[aria-sort="descending"] button { color: var(--blue); }
+tbody tr:nth-child(even) { background: var(--alternate); }
+td { overflow-wrap: anywhere; }
+td.score { white-space: nowrap; }
+.sort-arrow { color: var(--blue); }
+.badge { display: inline-block; padding: .125rem .375rem; border-radius: .5rem; background: var(--alternate); font-size: .8125rem; font-weight: 600; }
+.project { min-width: 12rem; }
+.project a { font-weight: 700; }
+.desc { max-width: 29rem; margin-top: .125rem; color: var(--muted); }
+.record-detail-link { display: flex; align-items: center; width: fit-content; min-height: 44px; }
+.evidence-kind, td small { display: block; color: var(--muted); font-size: .8125rem; }
+.empty { padding: .75rem; text-align: center; color: var(--muted); }
+.pagination, .feeds { display: flex; flex-wrap: wrap; align-items: center; gap: .375rem .5rem; margin-top: .5rem; }
+.feeds a, .download-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.download-links { display: flex; flex-wrap: wrap; gap: .375rem .75rem; }
+.dashboard-secondary { display: grid; gap: .375rem; }
+.dashboard-secondary > details { min-width: 0; border: 1px solid var(--line); border-radius: .5rem; background: var(--panel); }
+.dashboard-secondary > details[open] { padding: 0 .75rem .75rem; }
+.dashboard-secondary > details[open] > summary { margin-inline: -.75rem; border-bottom: 1px solid var(--line); }
+.dashboard-secondary p { margin: .375rem 0; }
+@media (max-width: 70rem) {
+  .filters, .date-filters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 64rem) {
+  .mobile-sort { display: flex; align-items: center; flex-wrap: wrap; gap: .375rem; margin-block: .375rem; }
+  .mobile-sort select { flex: 1 1 11rem; }
+  .table-wrap { overflow: visible; border: 0; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table, tbody { display: block; }
+  thead button { display: none; }
+  tbody tr { display: flex; flex-direction: column; }
+  tbody tr { min-width: 0; padding: .25rem .5rem; margin-bottom: .5rem; border: 1px solid var(--line); border-radius: .5rem; }
+  td { display: grid; grid-template-columns: minmax(5.5rem, .5fr) minmax(0, 1fr); padding: .25rem 0; gap: .375rem; border: 0; }
+  td::before { content: attr(data-label); color: var(--muted); font-weight: 650; }
+  td.project { min-width: 0; order: -1; }
+  td.empty { display: block; }
+}
+@media (max-width: 40rem) {
+  .filters, .date-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .filters > label[for="search"] { grid-column: 1 / -1; }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card { padding: .25rem .375rem; }
+  .bid-card { grid-column: 1 / -1; }
+  .value { font-size: 1rem; }
+  .result-heading { gap: .125rem .375rem; }
+}
 </style>
 </head>
 <body>
 <header>
-<h1>Idaho Public Project Intelligence</h1>
-<p>State, city and Treasure Valley public construction, procurement and bid-result intelligence</p>
+  <div>
+    <h1>Idaho Public Project Intelligence</h1>
+    <p>Published snapshot · <time id="updated">Loading…</time></p>
+  </div>
+  <div class="appearance-control">
+    <label for="appearance">Appearance</label>
+    <select id="appearance">
+      <option value="light">Soft Light</option><option value="dark">Slate Dark</option><option value="system">Use System</option>
+    </select>
+  </div>
 </header>
 <main>
-<p class="muted">Counts describe published procurement records, including retained records. Coverage outside the collected sources is unknown; open-view membership is not confirmation of an active bid.</p>
-<section class="cards">
-<div class="card"><div class="label">Tracked records</div><div class="value" id="total">—</div></div>
-<div class="card"><div class="label">Open opportunities</div><div class="value" id="openCount">—</div></div>
-<div class="card"><div class="label">Treasure Valley open</div><div class="value" id="tvCount">—</div></div>
-<div class="card"><div class="label">Building / facility open</div><div class="value" id="buildingCount">—</div></div>
-<div class="card"><div class="label">Bid results / awards</div><div class="value" id="resultsCount">—</div></div>
+<section class="panel" aria-label="Find procurement records">
+  <div class="record-toolbar">
+    <h2>Find projects</h2>
+    <button id="export-csv" type="button" aria-label="Download filtered CSV" disabled>Export CSV</button>
+    <button id="reset" type="button" aria-label="Reset filters">Reset</button>
+  </div>
+<div class="filters">
+  <label for="search">Search<input id="search" placeholder="Search any project, agency, bidder, number…"></label>
+  <label for="view">Procurement view<select id="view"><option value="">All records</option><option value="open">Open opportunities</option><option value="results">Bid results / awards</option></select></label>
+  <label for="source">Source<select id="source"><option value="">All sources</option></select></label>
+  <label for="stage">Stage<select id="stage"><option value="">All stages</option></select></label>
+  <label for="category">Category<select id="category"><option value="">All categories</option></select></label>
+  <label for="type">Solicitation type<select id="type"><option value="">All solicitation types</option></select></label>
+</div>
+  <details class="advanced" id="advanced-filters">
+    <summary>Date and score filters</summary>
+<div class="date-filters">
+  <label for="dateField">Date evidence<select id="dateField"><option value="due_date">Filter by due / bid date</option><option value="posted_date">Filter by posted date</option><option value="first_seen">Filter by first seen</option></select></label>
+  <label for="datePreset">Date range<select id="datePreset"><option value="">All dates</option><option value="next7">Next 7 days</option><option value="next14">Next 14 days</option><option value="next30">Next 30 days</option><option value="last7">Last 7 days</option><option value="last30">Last 30 days</option><option value="last90">Last 90 days</option></select></label>
+  <label for="dateFrom">From date<input id="dateFrom" type="date" aria-label="From date"></label>
+  <label for="dateTo">Through date<input id="dateTo" type="date" aria-label="To date"></label>
+  <label for="minScore">Minimum score<select id="minScore"><option value="0">Any score</option><option value="40">Score 40+</option><option value="60">Score 60+</option><option value="80">Score 80+</option></select></label>
+</div>
+  </details>
+
+  <p class="inventory-line"><strong id="total">—</strong> published procurement records in covered sources</p>
+  <div class="cards" aria-label="Matching procurement summary">
+    <div class="card"><div class="label">Matching records</div><div class="value" id="matchingTotal">—</div></div>
+    <div class="card"><div class="label">Open or upcoming</div><div class="value" id="openCount">—</div><p id="openBreakdown"></p></div>
+    <div class="card"><div class="label">Bid results / award stage</div><div class="value" id="resultsCount">—</div><p id="resultBreakdown"></p></div>
+    <div class="card"><div class="label">Closed records</div><div class="value" id="closedCount">—</div></div>
+    <div class="card bid-card"><div class="label">Lowest submitted bids</div><div class="value" id="bidTotal">—</div><p id="bidCoverage"></p></div>
+  </div>
+  <p class="summary-context">Open or upcoming · <strong id="tvCount">—</strong> Treasure Valley · <strong id="buildingCount">—</strong> building / facility</p>
+  <p id="active-filters" hidden></p>
 </section>
 
-<section class="panel">
-<div class="panel-title"><div><strong>RSS feeds</strong><div class="muted">Subscribe to the slices you actually want to monitor.</div></div></div>
+<section class="panel" aria-labelledby="results-heading">
+  <div class="result-heading">
+    <h2 id="results-heading">Public project records</h2>
+    <span class="result-count muted" id="count" aria-live="polite">Loading…</span>
+  </div>
+  <label for="mobile-sort" class="mobile-sort">Sort results
+    <select id="mobile-sort" aria-label="Sort results on phone"></select>
+  </label>
+<nav class="pagination" aria-label="Project result pages"><button id="prev-page" type="button" disabled>Previous</button><button id="next-page" type="button" disabled>Next</button><span id="page-summary" aria-live="polite"></span><label for="page-size">Rows per page</label><select id="page-size"><option>25</option><option selected>50</option><option>100</option></select></nav>
+<div class="table-wrap"><table id="project-results" role="table" aria-label="Matching procurement records">
+<thead role="rowgroup"><tr role="row">
+<th scope="col" role="columnheader" class="sortable" data-sort="score" aria-label="Score"><button type="button">Score<span class="sort-arrow">▼</span></button></th>
+<th scope="col" role="columnheader" class="sortable" data-sort="due_date" aria-label="Recorded date"><button type="button">Recorded date<span class="sort-arrow"></span></button></th>
+<th scope="col" role="columnheader" class="sortable" data-sort="posted_date" aria-label="Posted"><button type="button">Posted<span class="sort-arrow"></span></button></th>
+<th scope="col" role="columnheader" class="sortable" data-sort="agency" aria-label="Agency"><button type="button">Agency<span class="sort-arrow"></span></button></th>
+<th scope="col" role="columnheader" class="sortable" data-sort="title" aria-label="Project / Location"><button type="button">Project / Location<span class="sort-arrow"></span></button></th>
+<th scope="col" role="columnheader" class="sortable" data-sort="stage" aria-label="Stage"><button type="button">Stage<span class="sort-arrow"></span></button></th>
+<th scope="col" role="columnheader" class="sortable" data-sort="solicitation_type" aria-label="Type"><button type="button">Type<span class="sort-arrow"></span></button></th>
+<th scope="col" role="columnheader" class="sortable" data-sort="solicitation_number" aria-label="Number"><button type="button">Number<span class="sort-arrow"></span></button></th>
+<th scope="col" role="columnheader" class="sortable" data-sort="category" aria-label="Category"><button type="button">Category<span class="sort-arrow"></span></button></th>
+<th scope="col" role="columnheader" class="sortable" data-sort="estimated_value" aria-label="Reported amount"><button type="button">Reported amount<span class="sort-arrow"></span></button></th>
+<th scope="col" role="columnheader" class="sortable" data-sort="bidders" aria-label="Bidders"><button type="button">Bidders<span class="sort-arrow"></span></button></th>
+<th scope="col" role="columnheader" class="sortable" data-sort="first_seen" aria-label="First seen"><button type="button">First seen<span class="sort-arrow"></span></button></th>
+</tr></thead><tbody id="rows" role="rowgroup"></tbody>
+</table></div>
+</section>
+
+<section class="dashboard-secondary" aria-label="Source information, downloads and subscriptions">
+  <details id="coverage" data-secondary>
+    <summary>Source coverage</summary>
+    <p class="muted">The inventory covers published procurement records from the collected sources. It includes retained records and source-reported open and upcoming statuses. Confirm deadlines with the issuing agency.</p>
+  </details>
+  <details id="sources" data-secondary>
+    <summary>Collector health</summary>
+    <p class="muted" id="source-checked">Loading source health…</p>
+    <ul id="source-status"></ul>
+    <a href="data/sources.json">Source health JSON</a>
+  </details>
+  <details id="downloads" data-secondary>
+    <summary>Downloads and data notes</summary>
+    <p class="muted">The bid total counts one reconciled Idaho DPW lowest submitted bid per matching solicitation. Award amounts and awardees require separate evidence.</p>
+    <p class="muted">Recorded dates label bid cutoffs, bid results, or planning targets by source. Observation dates describe when this feed collected the records.</p>
+    <nav class="download-links" aria-label="Public Projects downloads">
+      <a href="data/opportunities.json">Procurement records JSON</a>
+      <a href="data/sources.json">Source health JSON</a>
+    </nav>
+  </details>
+  <details id="rss" data-secondary>
+    <summary>RSS feeds</summary>
 <div class="feeds">
 <a href="feeds/all-public-projects.xml">All opportunities</a><a href="feeds/treasure-valley.xml">Treasure Valley</a><a href="feeds/construction.xml">Construction</a><a href="feeds/building-projects.xml">Building projects</a><a href="feeds/materials-equipment.xml">Materials & equipment</a><a href="feeds/design-rfq.xml">Design / RFQ</a><a href="feeds/closing-14-days.xml">Closing 14 days</a><a href="feeds/new-this-week.xml">New this week</a><a href="feeds/awards.xml">Awards / bid results</a><a href="feeds/early-opportunities.xml">Early opportunities</a>
 </div>
-</section>
-
-<section class="panel">
-<div class="panel-title"><div><strong>Find projects</strong><div class="muted">Search across project name, description, agency, location, solicitation number, contact and bidders.</div></div><div><button id="export-csv" type="button" disabled>Download filtered CSV</button> <button id="reset">Reset filters</button></div></div>
-<div class="filters">
-<input id="search" placeholder="Search any project, agency, bidder, number…">
-<select id="view"><option value="">All records</option><option value="open">Open opportunities</option><option value="results">Bid results / awards</option></select>
-<select id="source"><option value="">All sources</option></select>
-<select id="stage"><option value="">All stages</option></select>
-<select id="category"><option value="">All categories</option></select>
-<select id="type"><option value="">All solicitation types</option></select>
-</div>
-<div class="date-filters">
-<select id="dateField"><option value="due_date">Filter by due / bid date</option><option value="posted_date">Filter by posted date</option><option value="first_seen">Filter by first seen</option></select>
-<select id="datePreset"><option value="">All dates</option><option value="next7">Next 7 days</option><option value="next14">Next 14 days</option><option value="next30">Next 30 days</option><option value="last7">Last 7 days</option><option value="last30">Last 30 days</option><option value="last90">Last 90 days</option></select>
-<input id="dateFrom" type="date" aria-label="From date">
-<input id="dateTo" type="date" aria-label="To date">
-<select id="minScore"><option value="0">Any score</option><option value="40">Score 40+</option><option value="60">Score 60+</option><option value="80">Score 80+</option></select>
-</div>
-</section>
-
-<section class="panel">
-<div class="panel-title"><div><strong>Public project opportunities</strong><div class="muted" id="updated">Loading…</div></div><div><span class="result-count" id="count" aria-live="polite"></span><div class="muted">Click any column header to order; click again to reverse.</div></div></div>
-<div class="table-wrap"><table>
-<thead><tr>
-<th class="sortable active" data-sort="score">Score<span class="sort-arrow">▼</span></th>
-<th class="sortable" data-sort="due_date">Due / Bid date<span class="sort-arrow"></span></th>
-<th class="sortable" data-sort="posted_date">Posted<span class="sort-arrow"></span></th>
-<th class="sortable" data-sort="agency">Agency<span class="sort-arrow"></span></th>
-<th class="sortable" data-sort="title">Project / Location<span class="sort-arrow"></span></th>
-<th class="sortable" data-sort="stage">Stage<span class="sort-arrow"></span></th>
-<th class="sortable" data-sort="solicitation_type">Type<span class="sort-arrow"></span></th>
-<th class="sortable" data-sort="solicitation_number">Number<span class="sort-arrow"></span></th>
-<th class="sortable" data-sort="category">Category<span class="sort-arrow"></span></th>
-<th class="sortable" data-sort="estimated_value">Est. / Low bid<span class="sort-arrow"></span></th>
-<th class="sortable" data-sort="bidders">Bidders<span class="sort-arrow"></span></th>
-<th class="sortable" data-sort="first_seen">First seen<span class="sort-arrow"></span></th>
-</tr></thead><tbody id="rows"></tbody>
-</table></div>
-<nav class="pagination" aria-label="Project result pages"><button id="prev-page" type="button" disabled>Previous</button><button id="next-page" type="button" disabled>Next</button><span id="page-summary" aria-live="polite"></span><label for="page-size">Rows per page</label><select id="page-size"><option>25</option><option selected>50</option><option>100</option></select></nav>
+  </details>
 </section>
 </main>
 <script>
 /* Shared record helpers. */
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const money=n=>n==null||Number.isNaN(Number(n))?'—':new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(Number(n));
+const currency = new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
+function money(value){
+  if(value==null || value==='' || !Number.isFinite(Number(value))) return '—';
+  return currency.format(Number(value));
+}
 let data=[],sortKey='score',sortDirection='desc',generatedAt='';
 
 function dateValue(value){if(!value)return 0;const s=String(value).slice(0,10);const t=Date.parse(/^\d{4}-\d{2}-\d{2}$/.test(s)?s+'T00:00:00':value);return Number.isNaN(t)?0:t}
@@ -119,7 +270,12 @@ function sortValue(r,key){
 }
 function compareRows(a,b){const av=sortValue(a,sortKey),bv=sortValue(b,sortKey);let cmp;if(typeof av==='number'&&typeof bv==='number')cmp=av-bv;else cmp=String(av).localeCompare(String(bv),undefined,{numeric:true,sensitivity:'base'});if(cmp===0&&sortKey!=='score')cmp=Number(a.score||0)-Number(b.score||0);return sortDirection==='asc'?cmp:-cmp}
 function updateSortHeaders(){document.querySelectorAll('th.sortable').forEach(th=>{const active=th.dataset.sort===sortKey;th.classList.toggle('active',active);th.querySelector('.sort-arrow').textContent=active?(sortDirection==='asc'?'▲':'▼'):'';th.setAttribute('aria-sort',active?(sortDirection==='asc'?'ascending':'descending'):'none')})}
-function bidderSummary(r){const bids=r.bidders||[];if(!bids.length)return '—';const priced=bids.filter(b=>b.base_bid!=null).sort((a,b)=>Number(a.base_bid)-Number(b.base_bid));const lead=priced[0];return `<strong>${bids.length}</strong>${lead?`<div class="muted">Low: ${esc(lead.contractor||'')} ${money(lead.base_bid)}</div>`:''}`}
+function bidderSummary(r){
+  const bids=r.bidders||[];
+  if(!bids.length) return '—';
+  const lead=bids.filter(b=>bidCents(b.base_bid)!==null).sort((a,b)=>Number(a.base_bid)-Number(b.base_bid))[0];
+  return `<strong>${bids.length}</strong>${lead?`<small>Lowest submitted: ${esc(lead.contractor||'')} ${money(lead.base_bid)}</small>`:''}`;
+}
 
 // Pagination and complete filtered CSV adapted from draft PR #11,
 // scout/public-project-reporting-labels at 49bc8096276a6a6d04b0faf9fdef31258dde45b1.
@@ -158,6 +314,7 @@ function seenEvidence(r,asOf){
 function stageEvidence(r){
  if(r.source==='Idaho Purchasing' && /^(PADD|PA)\b/i.test(r.title||''))return 'Informational agreement; not a call for bids';
  if(r.stage==='BID_RESULTS')return 'Bid result; not award evidence';
+ if(r.source==='Idaho Purchasing' && r.stage==='AWARDED' && r.status==='COMPLETED')return 'Source status completed; award unverified';
  if(r.stage==='AWARDED')return 'Award reported; no awardee verified here';
  return '';
 }
@@ -197,35 +354,168 @@ function projectTitleHtml(record){
  const official=primary?`<a href="${esc(primary.url)}" target="_blank" rel="noopener noreferrer">${title}</a><small class="evidence-kind">${esc(primary.label)}</small>`:`<span>${title}</span><small class="evidence-kind">Official link unavailable</small>`;
  return `${official}<a class="record-detail-link" href="project.html?id=${encodeURIComponent(record.id)}">View full details</a>`;
 }
+function bidCents(value){
+  if(typeof value!=='number' && (typeof value!=='string' || !value.trim())) return null;
+  const number=Number(value);
+  const cents=Math.round(number*100);
+  return number>=0 && Number.isSafeInteger(cents) && Math.abs(number*100-cents)<.0001 ? cents : null;
+}
+function submittedBidSummary(rows){
+  const comparable=new Map();
+  for(const record of rows){
+    if(record.source!=='Idaho DPW' || record.stage!=='BID_RESULTS') continue;
+    const agency=String(record.agency??'').trim().replace(/\s+/g,' ').toLowerCase();
+    const solicitation=String(record.solicitation_number??'').trim().replace(/\s+/g,' ').toLowerCase();
+    if(!agency || !solicitation) continue;
+    const reported=bidCents(record.estimated_value);
+    const bids=(record.bidders||[]).map(bid=>bidCents(bid.base_bid)).filter(amount=>amount!==null);
+    if(reported===null || !bids.length || reported!==Math.min(...bids)) continue;
+    const key=JSON.stringify([agency,solicitation]);
+    if(!comparable.has(key)) comparable.set(key,reported);
+    else if(comparable.get(key)!==reported) comparable.set(key,null);
+  }
+  const known=[...comparable.values()].filter(amount=>amount!==null);
+  return {count:known.length,cents:known.reduce((sum,amount)=>sum+amount,0)};
+}
+function renderSummary(rows){
+  const open=rows.filter(isOpen);
+  const results=rows.filter(isResult);
+  const bids=submittedBidSummary(rows);
+  document.getElementById('matchingTotal').textContent=rows.length.toLocaleString();
+  document.getElementById('openCount').textContent=open.length.toLocaleString();
+  document.getElementById('openBreakdown').textContent=
+    open.filter(r=>r.stage==='OPEN_BID').length.toLocaleString()+' recorded open bids';
+  document.getElementById('resultsCount').textContent=results.length.toLocaleString();
+  document.getElementById('resultBreakdown').textContent=
+    results.filter(r=>r.stage==='BID_RESULTS').length.toLocaleString()+' bid results';
+  document.getElementById('closedCount').textContent=(rows.length-open.length-results.length).toLocaleString();
+  document.getElementById('tvCount').textContent=open.filter(treasureValley).length.toLocaleString();
+  document.getElementById('buildingCount').textContent=open.filter(r=>r.category==='BUILDING').length.toLocaleString();
+  document.getElementById('bidTotal').textContent=bids.count?currency.format(bids.cents/100):'—';
+  document.getElementById('bidCoverage').textContent=
+    bids.count.toLocaleString()+' verified low bids across '+rows.length.toLocaleString()+' matching records';
+}
+function updateAdvancedFilterSummary(){
+  const active=[];
+  const field=document.getElementById('dateField');
+  const preset=document.getElementById('datePreset');
+  const from=document.getElementById('dateFrom').value;
+  const to=document.getElementById('dateTo').value;
+  const score=Number(document.getElementById('minScore').value);
+  if(preset.value) active.push(field.selectedOptions[0].textContent.replace('Filter by ','')+' · '+preset.selectedOptions[0].textContent);
+  else if(from || to) active.push(field.selectedOptions[0].textContent.replace('Filter by ','')+' · '+[from,to].filter(Boolean).join(' to '));
+  if(score) active.push('Minimum score '+score);
+  const summary=document.getElementById('active-filters');
+  summary.textContent=active.join(' · ');
+  summary.hidden=!active.length;
+}
+function resultCell(label, content, className=''){
+  return `<td role="cell" data-label="${label}" class="${className}"><div>${content}</div></td>`;
+}
+function dateCell(value, evidence){
+  return `${esc(value||'—')}<small>${esc(evidence)}</small>`;
+}
 function render(){
- const rows=filteredRows();
- const page=RecordView.pageWindow(rows.length,document.getElementById('page-size').value,pageNumber);
- pageNumber=page.page;
- const start=page.start,visible=rows.slice(start,page.end);
- document.getElementById('prev-page').disabled=pageNumber<=1;
- document.getElementById('next-page').disabled=pageNumber>=page.pages;
- document.getElementById('page-summary').textContent=`Page ${pageNumber} of ${page.pages}`;
- document.getElementById('export-csv').disabled=!rows.length;
- updateSortHeaders();document.getElementById('count').textContent=`Published: ${data.length.toLocaleString()} · Matching: ${rows.length.toLocaleString()} · Shown: ${rows.length?`${start+1}–${start+visible.length}`:'0'}`;
- if(!rows.length){document.getElementById('rows').innerHTML='<tr><td colspan="12" class="empty">No projects match the current filters.</td></tr>';return}
- document.getElementById('rows').innerHTML=visible.map(r=>`<tr>
- <td class="score"><strong>${Number(r.score||0)}</strong></td>
- <td class="date">${esc(r.due_date||'TBD')}</td>
- <td class="date">${esc(r.posted_date||'—')}</td>
- <td>${esc(r.agency||'—')}<div class="muted">${esc(r.source||'')}</div></td>
- <td class="project">${projectTitleHtml(r)}<div>${esc(r.location||'')}</div><div class="desc">${esc((r.description||'').slice(0,220))}</div></td>
- <td><span class="badge">${esc(r.stage||'—')}</span></td>
- <td>${esc(r.solicitation_type||'—')}</td>
- <td>${esc(r.solicitation_number||'—')}</td>
- <td>${esc(r.category||'—')}</td>
- <td class="money">${money(r.estimated_value)}</td>
- <td class="num">${bidderSummary(r)}</td>
- <td class="date">${esc((r.first_seen||'').slice(0,10)||'—')}</td>
- </tr>`).join('');
+  const rows=filteredRows();
+  const page=RecordView.pageWindow(rows.length,document.getElementById('page-size').value,pageNumber);
+  pageNumber=page.page;
+  const start=page.start,visible=rows.slice(start,page.end);
+  document.getElementById('prev-page').disabled=pageNumber<=1;
+  document.getElementById('next-page').disabled=pageNumber>=page.pages;
+  document.getElementById('page-summary').textContent=`Page ${pageNumber} of ${page.pages}`;
+  document.getElementById('export-csv').disabled=!rows.length;
+  document.getElementById('mobile-sort').value=`${sortKey}:${sortDirection}`;
+  updateSortHeaders();
+  renderSummary(rows);
+  updateAdvancedFilterSummary();
+  document.getElementById('count').textContent=`Published: ${data.length.toLocaleString()} · Matching: ${rows.length.toLocaleString()} · Shown: ${rows.length?`${start+1}–${start+visible.length}`:'0'}`;
+  if(!rows.length){
+    document.getElementById('rows').innerHTML='<tr><td colspan="12" class="empty">No projects match the current filters.</td></tr>';
+    return;
+  }
+  document.getElementById('rows').innerHTML=visible.map(r=>`<tr role="row" data-project-id="${esc(r.id)}">
+    ${resultCell('Score',`<strong>${esc(r.score??'—')}</strong>`,'score')}
+    ${resultCell('Recorded date',dateCell(r.due_date,dueEvidence(r,generatedAt)),'date')}
+    ${resultCell('Posted',dateCell(r.posted_date,postedEvidence(r)),'date')}
+    ${resultCell('Agency',`${esc(r.agency||'—')}<small>${esc(r.source||'')}</small>`)}
+    ${resultCell('Project / Location',`${projectTitleHtml(r)}<div>${esc(r.location||'')}</div><div class="desc">${esc((r.description||'').slice(0,220))}</div>`,'project')}
+    ${resultCell('Stage',`<span class="badge">${esc(r.stage||'—')}</span><small>${esc(stageEvidence(r)||r.status||'')}</small>`)}
+    ${resultCell('Type',esc(r.solicitation_type||'—'))}
+    ${resultCell('Number',esc(r.solicitation_number||'—'))}
+    ${resultCell('Category',esc(r.category||'—'))}
+    ${resultCell('Reported amount',`${money(r.estimated_value)}<small>${esc(amountEvidence(r))}</small>`,'money')}
+    ${resultCell('Bidders',bidderSummary(r),'num')}
+    ${resultCell('First observed',dateCell((r.first_seen||'').slice(0,10),seenEvidence(r,generatedAt)),'date')}
+  </tr>`).join('');
 }
 
 function resetFilters(){['search','view','source','stage','category','type','datePreset','dateFrom','dateTo'].forEach(id=>document.getElementById(id).value='');document.getElementById('dateField').value='due_date';document.getElementById('minScore').value='0';resetPageAndRender()}
-async function boot(){const payload=await fetch('data/opportunities.json?'+Date.now()).then(r=>{if(!r.ok)throw Error('Project snapshot unavailable');return r.json()});if(!Array.isArray(payload.opportunities)||!payload.generated_at)throw Error('Invalid project snapshot');data=payload.opportunities;generatedAt=payload.generated_at||'';fill('source','source');fill('stage','stage');fill('category','category');fill('type','solicitation_type');const open=data.filter(isOpen),tv=open.filter(treasureValley),building=open.filter(r=>r.category==='BUILDING'),results=data.filter(isResult);document.getElementById('total').textContent=data.length.toLocaleString();document.getElementById('openCount').textContent=open.length.toLocaleString();document.getElementById('tvCount').textContent=tv.length.toLocaleString();document.getElementById('buildingCount').textContent=building.length.toLocaleString();document.getElementById('resultsCount').textContent=results.length.toLocaleString();document.getElementById('updated').textContent=generatedAt?`Data generated ${new Date(generatedAt).toLocaleString()}`:'';render()}
+async function boot(){
+  const response=await fetch('data/opportunities.json?'+Date.now());
+  if(!response.ok) throw Error('Project snapshot unavailable');
+  const payload=await response.json();
+  if(!Array.isArray(payload.opportunities)||!payload.generated_at) throw Error('Invalid project snapshot');
+  data=payload.opportunities;
+  generatedAt=payload.generated_at;
+  fill('source','source');
+  fill('stage','stage');
+  fill('category','category');
+  fill('type','solicitation_type');
+  document.getElementById('total').textContent=data.length.toLocaleString();
+  const snapshot=document.getElementById('updated');
+  snapshot.textContent=mountainTimestamp(generatedAt);
+  if(Number.isFinite(Date.parse(generatedAt))) snapshot.dateTime=generatedAt;
+  render();
+}
+async function loadSourceHealth(){
+  const checked=document.getElementById('source-checked');
+  try {
+    const response=await fetch('data/sources.json',{cache:'no-cache'});
+    if(!response.ok) throw Error('Source health unavailable');
+    const payload=await response.json();
+    if(!Array.isArray(payload.collector_status)) throw Error('Source health unavailable');
+    checked.textContent='Health snapshot · '+mountainTimestamp(payload.generated_at);
+    const status=document.getElementById('source-status');
+    for(const source of payload.collector_status){
+      const item=document.createElement('li');
+      item.textContent=[source.source,source.status,
+        Number.isInteger(source.records_seen)?source.records_seen.toLocaleString()+' seen':'',
+        Number.isInteger(source.qualifying_records)?source.qualifying_records.toLocaleString()+' qualified':'',
+        source.note].filter(Boolean).join(' · ');
+      status.append(item);
+    }
+  } catch (_) {
+    checked.textContent='Source health is unavailable.';
+  }
+}
+const appearance=document.getElementById('appearance');
+appearance.value=document.documentElement.dataset.theme||'system';
+appearance.addEventListener('change',()=>{
+  document.documentElement.dataset.theme=appearance.value;
+  try { localStorage.setItem('idaho-public-projects-appearance',appearance.value); } catch (_) {}
+});
+const sortSelect=document.getElementById('mobile-sort');
+for(const header of document.querySelectorAll('th.sortable')){
+  const key=header.dataset.sort;
+  const label=header.getAttribute('aria-label');
+  for(const direction of ['desc','asc']){
+    const option=document.createElement('option');
+    option.value=`${key}:${direction}`;
+    option.textContent=`${label} · ${direction==='desc'?'descending':'ascending'}`;
+    sortSelect.add(option);
+  }
+}
+sortSelect.addEventListener('change',()=>{
+  [sortKey,sortDirection]=sortSelect.value.split(':');
+  resetPageAndRender();
+});
+function openLinkedSection(){
+  const section=document.getElementById(location.hash.slice(1));
+  if(section?.matches('details[data-secondary]')) section.open=true;
+}
+window.addEventListener('hashchange',openLinkedSection);
+openLinkedSection();
+loadSourceHealth();
 ['search'].forEach(id=>document.getElementById(id).addEventListener('input',resetPageAndRender));['view','source','stage','category','type','dateField','datePreset','dateFrom','dateTo','minScore'].forEach(id=>document.getElementById(id).addEventListener('change',resetPageAndRender));document.getElementById('reset').addEventListener('click',resetFilters);document.querySelectorAll('th.sortable').forEach(th=>th.addEventListener('click',()=>{const next=th.dataset.sort;if(sortKey===next)sortDirection=sortDirection==='asc'?'desc':'asc';else{sortKey=next;sortDirection=['score','due_date','posted_date','estimated_value','bidders','first_seen'].includes(next)?'desc':'asc'}resetPageAndRender()}));
 document.getElementById('prev-page').addEventListener('click',()=>{pageNumber--;render()});
 document.getElementById('next-page').addEventListener('click',()=>{pageNumber++;render()});
