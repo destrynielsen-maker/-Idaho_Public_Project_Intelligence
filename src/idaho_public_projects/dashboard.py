@@ -2,6 +2,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from .record_details import DETAIL_HTML, RECORD_VIEW_JS, PROJECT_LINKS_JS
+
 
 HTML = r'''<!doctype html>
 <html lang="en">
@@ -20,6 +22,7 @@ main{max-width:1580px;margin:0 auto;padding:22px}.cards{display:grid;grid-templa
 .table-wrap{overflow:auto;border:1px solid var(--line);border-radius:10px}table{width:100%;border-collapse:collapse;font-size:13px;min-width:1550px}th{position:sticky;top:0;background:#f8fafc;text-align:left;color:var(--muted);border-bottom:1px solid #dfe5ee;padding:10px 8px;white-space:nowrap;z-index:1}th.sortable{cursor:pointer;user-select:none}th.sortable:hover{color:var(--ink);background:#eef2f7}th.sortable.active{color:var(--ink)}.sort-arrow{display:inline-block;width:14px;margin-left:4px;color:#98a2b3}th.sortable.active .sort-arrow{color:var(--blue)}td{padding:10px 8px;border-bottom:1px solid #edf0f5;vertical-align:top}td.score,td.money,td.date,td.num{white-space:nowrap}.score strong{font-size:15px}.badge{display:inline-block;padding:3px 7px;border-radius:999px;background:#eef2f7;font-size:11px;font-weight:600;white-space:nowrap}.project{min-width:330px}.project a{font-weight:700}.desc{max-width:470px;margin-top:3px;color:var(--muted)}a{color:var(--blue)}.result-count{font-weight:600}.empty{padding:28px;text-align:center;color:var(--muted)}
 @media(max-width:1050px){.cards{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:1fr 1fr 1fr}.date-filters{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){main{padding:12px}.cards,.filters,.date-filters{grid-template-columns:1fr}.date-filters button{width:100%}}
+.pagination{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin-top:1rem}.pagination button,.pagination select{width:auto;min-height:44px}.pagination button:disabled{opacity:.45}.record-detail-link{display:block;margin-top:.4rem}.evidence-kind{display:block;font-size:12px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -28,6 +31,7 @@ main{max-width:1580px;margin:0 auto;padding:22px}.cards{display:grid;grid-templa
 <p>State, city and Treasure Valley public construction, procurement and bid-result intelligence</p>
 </header>
 <main>
+<p class="muted">Counts describe published procurement records, including retained records. Coverage outside the collected sources is unknown; open-view membership is not confirmation of an active bid.</p>
 <section class="cards">
 <div class="card"><div class="label">Tracked records</div><div class="value" id="total">—</div></div>
 <div class="card"><div class="label">Open opportunities</div><div class="value" id="openCount">—</div></div>
@@ -44,7 +48,7 @@ main{max-width:1580px;margin:0 auto;padding:22px}.cards{display:grid;grid-templa
 </section>
 
 <section class="panel">
-<div class="panel-title"><div><strong>Find projects</strong><div class="muted">Search across project name, description, agency, location, solicitation number, contact and bidders.</div></div><button id="reset">Reset filters</button></div>
+<div class="panel-title"><div><strong>Find projects</strong><div class="muted">Search across project name, description, agency, location, solicitation number, contact and bidders.</div></div><div><button id="export-csv" type="button" disabled>Download filtered CSV</button> <button id="reset">Reset filters</button></div></div>
 <div class="filters">
 <input id="search" placeholder="Search any project, agency, bidder, number…">
 <select id="view"><option value="">All records</option><option value="open">Open opportunities</option><option value="results">Bid results / awards</option></select>
@@ -63,7 +67,7 @@ main{max-width:1580px;margin:0 auto;padding:22px}.cards{display:grid;grid-templa
 </section>
 
 <section class="panel">
-<div class="panel-title"><div><strong>Public project opportunities</strong><div class="muted" id="updated">Loading…</div></div><div><span class="result-count" id="count"></span><div class="muted">Click any column header to order; click again to reverse.</div></div></div>
+<div class="panel-title"><div><strong>Public project opportunities</strong><div class="muted" id="updated">Loading…</div></div><div><span class="result-count" id="count" aria-live="polite"></span><div class="muted">Click any column header to order; click again to reverse.</div></div></div>
 <div class="table-wrap"><table>
 <thead><tr>
 <th class="sortable active" data-sort="score">Score<span class="sort-arrow">▼</span></th>
@@ -80,9 +84,11 @@ main{max-width:1580px;margin:0 auto;padding:22px}.cards{display:grid;grid-templa
 <th class="sortable" data-sort="first_seen">First seen<span class="sort-arrow"></span></th>
 </tr></thead><tbody id="rows"></tbody>
 </table></div>
+<nav class="pagination" aria-label="Project result pages"><button id="prev-page" type="button" disabled>Previous</button><button id="next-page" type="button" disabled>Next</button><span id="page-summary" aria-live="polite"></span><label for="page-size">Rows per page</label><select id="page-size"><option>25</option><option selected>50</option><option>100</option></select></nav>
 </section>
 </main>
 <script>
+/* Shared record helpers. */
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money=n=>n==null||Number.isNaN(Number(n))?'—':new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(Number(n));
 let data=[],sortKey='score',sortDirection='desc',generatedAt='';
@@ -115,17 +121,99 @@ function compareRows(a,b){const av=sortValue(a,sortKey),bv=sortValue(b,sortKey);
 function updateSortHeaders(){document.querySelectorAll('th.sortable').forEach(th=>{const active=th.dataset.sort===sortKey;th.classList.toggle('active',active);th.querySelector('.sort-arrow').textContent=active?(sortDirection==='asc'?'▲':'▼'):'';th.setAttribute('aria-sort',active?(sortDirection==='asc'?'ascending':'descending'):'none')})}
 function bidderSummary(r){const bids=r.bidders||[];if(!bids.length)return '—';const priced=bids.filter(b=>b.base_bid!=null).sort((a,b)=>Number(a.base_bid)-Number(b.base_bid));const lead=priced[0];return `<strong>${bids.length}</strong>${lead?`<div class="muted">Low: ${esc(lead.contractor||'')} ${money(lead.base_bid)}</div>`:''}`}
 
-function render(){
+// Pagination and complete filtered CSV adapted from draft PR #11,
+// scout/public-project-reporting-labels at 49bc8096276a6a6d04b0faf9fdef31258dde45b1.
+function mountainTimestamp(raw){
+ if(!raw)return 'Not recorded';
+ const d=new Date(raw);if(!Number.isFinite(d.getTime()))return 'Not recorded';
+ return new Intl.DateTimeFormat('en-US',{timeZone:'America/Boise',dateStyle:'medium',timeStyle:'short'}).format(d)+' Mountain';
+}
+function deadlineKind(r){
+ if(!r.due_date)return 'Date not recorded';
+ if(r.source==='Idaho Purchasing')return 'Planning target (not a bid deadline)';
+ if(r.stage==='BID_RESULTS')return 'Bid date on result';
+ if(r.source==='Idaho DPW')return 'Recorded bid date';
+ if(['City of Boise','Ada County','ACHD'].includes(r.source))return 'Recorded bid cutoff';
+ return 'Recorded source date';
+}
+function dueEvidence(r,asOf){
+ const kind=deadlineKind(r);
+ if(!r.due_date||!asOf||!Number.isFinite(new Date(asOf).getTime()))return kind;
+ const localDay=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Boise',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(asOf));
+ const iso=['year','month','day'].map(k=>localDay.find(p=>p.type===k)?.value||'').join('-');
+ return r.due_date<iso && ['Recorded bid date','Recorded bid cutoff'].includes(kind) ? kind+' · past at snapshot; verify with source' : kind;
+}
+function postedEvidence(r){
+ if(!r.posted_date)return 'No posted date recorded';
+ if(r.source==='Idaho Purchasing')return 'Planning record created';
+ if(r.source==='City of Boise')return 'Reported event opening';
+ if(r.source==='ACHD')return 'Reported release date';
+ return 'Source-reported date';
+}
+function seenEvidence(r,asOf){
+ if(!r.last_seen)return 'Observation not recorded';
+ if(r.last_seen===asOf)return 'Seen in this snapshot';
+ return 'Retained; last observed '+mountainTimestamp(r.last_seen);
+}
+function stageEvidence(r){
+ if(r.source==='Idaho Purchasing' && /^(PADD|PA)\b/i.test(r.title||''))return 'Informational agreement; not a call for bids';
+ if(r.stage==='BID_RESULTS')return 'Bid result; not award evidence';
+ if(r.stage==='AWARDED')return 'Award reported; no awardee verified here';
+ return '';
+}
+function amountEvidence(r){
+ if(r.estimated_value==null||r.estimated_value==='')return '';
+ return r.source==='Idaho DPW'&&r.stage==='BID_RESULTS'?'Lowest parsed submitted bid; not an award':'Source-reported value';
+}
+
+function filteredRows(){
  const q=document.getElementById('search').value.trim().toLowerCase(),view=document.getElementById('view').value,source=document.getElementById('source').value,stage=document.getElementById('stage').value,category=document.getElementById('category').value,type=document.getElementById('type').value,minScore=Number(document.getElementById('minScore').value);
- const rows=data.filter(r=>(!q||searchText(r).includes(q))&&(!view||(view==='open'?isOpen(r):isResult(r)))&&(!source||r.source===source)&&(!stage||r.stage===stage)&&(!category||r.category===category)&&(!type||r.solicitation_type===type)&&Number(r.score||0)>=minScore&&passesDate(r)).sort(compareRows);
- updateSortHeaders();document.getElementById('count').textContent=`${rows.length.toLocaleString()} matching records`;
+ return data.filter(r=>(!q||searchText(r).includes(q))&&(!view||(view==='open'?isOpen(r):isResult(r)))&&(!source||r.source===source)&&(!stage||r.stage===stage)&&(!category||r.category===category)&&(!type||r.solicitation_type===type)&&Number(r.score||0)>=minScore&&passesDate(r)).sort(compareRows);
+}
+function csvCell(value){
+ let text=value==null?'':String(value);
+ // Neutralize spreadsheet formula triggers, including after whitespace or controls.
+ if(typeof value!=='number' && (/^[\s\p{Cc}\p{Cf}]*[=+\-@＝＋－＠]/u.test(text) || /^[\t\r\n]/.test(text)))text="'"+text;
+ return '"'+text.replace(/"/g,'""')+'"';
+}
+function exportRowsCsv(rows,asOf){
+ const headers=['Stable ID','Source','Agency','Title','Location','Solicitation number','Stored stage','Stored status','Category','Heuristic score','Recorded date','Recorded date type','Source posted date','Posted date type','First observed UTC','Last observed UTC','Snapshot UTC','Official project URL','Bidder count','Reported value','Reported value meaning','Stage evidence'];
+ const values=rows.map(r=>[r.id,r.source,r.agency,r.title,r.location,r.solicitation_number,r.stage,r.status,r.category,r.score,r.due_date,deadlineKind(r),r.posted_date,postedEvidence(r),r.first_seen,r.last_seen,asOf,RecordView.safeUrl(r.url)||'',(r.bidders||[]).length,r.estimated_value,amountEvidence(r),stageEvidence(r)]);
+ return [headers,...values].map(row=>row.map(csvCell).join(',')).join('\r\n')+'\r\n';
+}
+function downloadFilteredCsv(){
+ const rows=filteredRows();if(!rows.length)return;
+ const url=URL.createObjectURL(new Blob(['\uFEFF',exportRowsCsv(rows,generatedAt)],{type:'text/csv;charset=utf-8'}));
+ const a=document.createElement('a');
+ a.href=url;a.download='idaho-public-projects-'+(generatedAt||'snapshot').slice(0,10)+'.csv';
+ document.body.appendChild(a);
+ try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+}
+let pageNumber=1;
+function resetPageAndRender(){pageNumber=1;render()}
+function projectTitleHtml(record){
+ const primary=projectEvidence(record)[0];
+ const title=esc(record.title||'Untitled project');
+ const official=primary?`<a href="${esc(primary.url)}" target="_blank" rel="noopener noreferrer">${title}</a><small class="evidence-kind">${esc(primary.label)}</small>`:`<span>${title}</span><small class="evidence-kind">Official link unavailable</small>`;
+ return `${official}<a class="record-detail-link" href="project.html?id=${encodeURIComponent(record.id)}">View full details</a>`;
+}
+function render(){
+ const rows=filteredRows();
+ const page=RecordView.pageWindow(rows.length,document.getElementById('page-size').value,pageNumber);
+ pageNumber=page.page;
+ const start=page.start,visible=rows.slice(start,page.end);
+ document.getElementById('prev-page').disabled=pageNumber<=1;
+ document.getElementById('next-page').disabled=pageNumber>=page.pages;
+ document.getElementById('page-summary').textContent=`Page ${pageNumber} of ${page.pages}`;
+ document.getElementById('export-csv').disabled=!rows.length;
+ updateSortHeaders();document.getElementById('count').textContent=`Published: ${data.length.toLocaleString()} · Matching: ${rows.length.toLocaleString()} · Shown: ${rows.length?`${start+1}–${start+visible.length}`:'0'}`;
  if(!rows.length){document.getElementById('rows').innerHTML='<tr><td colspan="12" class="empty">No projects match the current filters.</td></tr>';return}
- document.getElementById('rows').innerHTML=rows.map(r=>`<tr>
+ document.getElementById('rows').innerHTML=visible.map(r=>`<tr>
  <td class="score"><strong>${Number(r.score||0)}</strong></td>
  <td class="date">${esc(r.due_date||'TBD')}</td>
  <td class="date">${esc(r.posted_date||'—')}</td>
  <td>${esc(r.agency||'—')}<div class="muted">${esc(r.source||'')}</div></td>
- <td class="project"><a href="${esc(r.url||'#')}" target="_blank" rel="noopener">${esc(r.title||'Untitled project')}</a><div>${esc(r.location||'')}</div><div class="desc">${esc((r.description||'').slice(0,220))}</div></td>
+ <td class="project">${projectTitleHtml(r)}<div>${esc(r.location||'')}</div><div class="desc">${esc((r.description||'').slice(0,220))}</div></td>
  <td><span class="badge">${esc(r.stage||'—')}</span></td>
  <td>${esc(r.solicitation_type||'—')}</td>
  <td>${esc(r.solicitation_number||'—')}</td>
@@ -136,14 +224,21 @@ function render(){
  </tr>`).join('');
 }
 
-function resetFilters(){['search','view','source','stage','category','type','datePreset','dateFrom','dateTo'].forEach(id=>document.getElementById(id).value='');document.getElementById('dateField').value='due_date';document.getElementById('minScore').value='0';render()}
-async function boot(){const payload=await fetch('data/opportunities.json?'+Date.now()).then(r=>r.json());data=payload.opportunities||[];generatedAt=payload.generated_at||'';fill('source','source');fill('stage','stage');fill('category','category');fill('type','solicitation_type');const open=data.filter(isOpen),tv=open.filter(treasureValley),building=open.filter(r=>r.category==='BUILDING'),results=data.filter(isResult);document.getElementById('total').textContent=data.length.toLocaleString();document.getElementById('openCount').textContent=open.length.toLocaleString();document.getElementById('tvCount').textContent=tv.length.toLocaleString();document.getElementById('buildingCount').textContent=building.length.toLocaleString();document.getElementById('resultsCount').textContent=results.length.toLocaleString();document.getElementById('updated').textContent=generatedAt?`Data generated ${new Date(generatedAt).toLocaleString()}`:'';render()}
-['search'].forEach(id=>document.getElementById(id).addEventListener('input',render));['view','source','stage','category','type','dateField','datePreset','dateFrom','dateTo','minScore'].forEach(id=>document.getElementById(id).addEventListener('change',render));document.getElementById('reset').addEventListener('click',resetFilters);document.querySelectorAll('th.sortable').forEach(th=>th.addEventListener('click',()=>{const next=th.dataset.sort;if(sortKey===next)sortDirection=sortDirection==='asc'?'desc':'asc';else{sortKey=next;sortDirection=['score','due_date','posted_date','estimated_value','bidders','first_seen'].includes(next)?'desc':'asc'}render()}));
-boot().catch(err=>{document.getElementById('updated').textContent='Unable to load project data';document.getElementById('rows').innerHTML=`<tr><td colspan="12" class="empty">${esc(err.message||err)}</td></tr>`});
+function resetFilters(){['search','view','source','stage','category','type','datePreset','dateFrom','dateTo'].forEach(id=>document.getElementById(id).value='');document.getElementById('dateField').value='due_date';document.getElementById('minScore').value='0';resetPageAndRender()}
+async function boot(){const payload=await fetch('data/opportunities.json?'+Date.now()).then(r=>{if(!r.ok)throw Error('Project snapshot unavailable');return r.json()});if(!Array.isArray(payload.opportunities)||!payload.generated_at)throw Error('Invalid project snapshot');data=payload.opportunities;generatedAt=payload.generated_at||'';fill('source','source');fill('stage','stage');fill('category','category');fill('type','solicitation_type');const open=data.filter(isOpen),tv=open.filter(treasureValley),building=open.filter(r=>r.category==='BUILDING'),results=data.filter(isResult);document.getElementById('total').textContent=data.length.toLocaleString();document.getElementById('openCount').textContent=open.length.toLocaleString();document.getElementById('tvCount').textContent=tv.length.toLocaleString();document.getElementById('buildingCount').textContent=building.length.toLocaleString();document.getElementById('resultsCount').textContent=results.length.toLocaleString();document.getElementById('updated').textContent=generatedAt?`Data generated ${new Date(generatedAt).toLocaleString()}`:'';render()}
+['search'].forEach(id=>document.getElementById(id).addEventListener('input',resetPageAndRender));['view','source','stage','category','type','dateField','datePreset','dateFrom','dateTo','minScore'].forEach(id=>document.getElementById(id).addEventListener('change',resetPageAndRender));document.getElementById('reset').addEventListener('click',resetFilters);document.querySelectorAll('th.sortable').forEach(th=>th.addEventListener('click',()=>{const next=th.dataset.sort;if(sortKey===next)sortDirection=sortDirection==='asc'?'desc':'asc';else{sortKey=next;sortDirection=['score','due_date','posted_date','estimated_value','bidders','first_seen'].includes(next)?'desc':'asc'}resetPageAndRender()}));
+document.getElementById('prev-page').addEventListener('click',()=>{pageNumber--;render()});
+document.getElementById('next-page').addEventListener('click',()=>{pageNumber++;render()});
+document.getElementById('page-size').addEventListener('change',resetPageAndRender);
+document.getElementById('export-csv').addEventListener('click',downloadFilteredCsv);
+boot().catch(err=>{document.getElementById('count').textContent='Record counts unavailable';document.getElementById('updated').textContent='Unable to load project data';document.getElementById('rows').innerHTML=`<tr><td colspan="12" class="empty">${esc(err.message||err)}</td></tr>`});
 </script>
 </body></html>'''
 
 
+HTML = HTML.replace("/* Shared record helpers. */", RECORD_VIEW_JS + "\n" + PROJECT_LINKS_JS)
+
 def write(path: Path):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(HTML, encoding="utf-8")
+    (path.parent / "project.html").write_text(DETAIL_HTML, encoding="utf-8")
