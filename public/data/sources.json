@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T00:57:17+00:00",
+  "generated_at": "2026-12-13T06:43:06+00:00",
   "collector_status": [
     {
       "source": "City of Boise",
-      "status": "EMPTY",
-      "records_seen": 0,
-      "qualifying_records": 0,
-      "note": "No records parsed from public source; collector may need source-specific refinement."
+      "status": "OK",
+      "records_seen": 3,
+      "qualifying_records": 3,
+      "note": ""
     },
     {
       "source": "Idaho DPW",
