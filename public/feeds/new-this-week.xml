@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:37:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:52:50 +0000</lastBuildDate>
     <item>
       <title>[54] Light Construction Service Contract, State of Idaho, Northern Region</title>
       <link>https://dpw.idaho.gov/construction/</link>
@@ -30,18 +30,18 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>[61] Purchase of Seed, Fertilizer, Chemicals, and Application Services (TMS 9004)</title>
+      <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
+      <description>Agency: City of Boise | Stage: OPEN_BID | Type: FB- | Due: 2027-01-06 | Location: Boise, Idaho&lt;br&gt;Open This bid is to purchase seed, fertilizer, and chemicals, and to obtain applications services for herbicides and/or fertilizers on crops at Twenty Mile South Farm, 9560 W. Nicholson Rd, Kuna, ID.</description>
+      <guid isPermaLink="false">boise-1caf896c66be3aec</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[62] Janssen Engineering Bldg HVAC Ph 4, University of Idaho, Moscow, Idaho</title>
       <link>https://dpw.idaho.gov/wp-content/uploads/2026/12/26253-Ad-Long.pdf</link>
       <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2027-01-21 | Location: Moscow, Idaho&lt;br&gt;Janssen Engineering Bldg HVAC Ph 4, University of Idaho, Moscow, Idaho</description>
       <guid isPermaLink="false">dpw-83de13a84417d9c0</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[75] Boise Cemetery Memorial Road Edging/Statue ADA Access, Idaho Department of Veterans Services, Boise, Idaho</title>
-      <link>https://dpw.idaho.gov/wp-content/uploads/2026/12/26600-Ad-Long.pdf</link>
-      <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2027-01-14 | Location: Boise, Idaho&lt;br&gt;Boise Cemetery Memorial Road Edging/Statue ADA Access, Idaho Department of Veterans Services, Boise, Idaho</description>
-      <guid isPermaLink="false">dpw-4eb0d6ac1820d80b</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[79] FY27 Maintenance Slurry Seal</title>
@@ -63,6 +63,20 @@
       <description>Agency: Ada County Highway District | Stage: OPEN_BID | Type: PROCUREMENT | Due: 2027-01-06 | Location: Ada County, Idaho&lt;br&gt;Preventive maintenance treatment used to seal cracks and improve roadway pavement condition, extending pavement life in Preventative Maintenance Zone 2 (Boise, Meridian, and Kuna, Idaho). The FY27 Maintenance Crack Seal project will include Crack Seal and Mastic to be applied in the areas shown on the 2027 Contractor Crack Seal Map. The 2027 Contractor Crack Seal - Mastic Only Map identifies locations where only Mastic will be applied; no Crack Seal material will be allowed at these locations.</description>
       <guid isPermaLink="false">achd-99aaf70aa80cdb19</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[79] Boise Cemetery Memorial Road Edging/Statue ADA Access, Idaho Department of Veterans Services, Boise, Idaho</title>
+      <link>https://dpw.idaho.gov/wp-content/uploads/2026/12/26600-Ad-Long.pdf</link>
+      <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2027-01-14 | Location: Boise, Idaho&lt;br&gt;Boise Cemetery Memorial Road Edging/Statue ADA Access, Idaho Department of Veterans Services, Boise, Idaho</description>
+      <guid isPermaLink="false">dpw-4eb0d6ac1820d80b</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[82] Albertsons Library Renovations, Bosie State University, Boise, Idaho</title>
+      <link>https://dpw.idaho.gov/wp-content/uploads/2026/12/25195-Ad-Long.pdf</link>
+      <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2027-01-28 | Location: Boise, Idaho&lt;br&gt;Albertsons Library Renovations, Bosie State University, Boise, Idaho</description>
+      <guid isPermaLink="false">dpw-bbc46d1bb1ed1868</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

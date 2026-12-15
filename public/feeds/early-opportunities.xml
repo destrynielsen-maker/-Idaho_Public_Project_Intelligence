@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:37:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:52:50 +0000</lastBuildDate>
     <item>
       <title>[25] RFP 717 - IDFG Website Rebuild</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -380,13 +380,6 @@
       <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[40] RFP 1405 - IDVS Janitorial Services Pocatello</title>
-      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: VETS | Stage: UPCOMING | Type: RFP | Due: 2027-01-14 | Location: Idaho&lt;br&gt;Anticipated Post Date: 10/07/2026 Anticipated Close Date: 11/02/2026 Anticipated Award Date: 12/30/2026</description>
-      <guid isPermaLink="false">idaho-purchasing-1eea9a07cada98be</guid>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[40] ITB 1449 - ITD Work Zone Safety Trucks</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
       <description>Agency: ITD | Stage: UPCOMING | Type: ITB | Due: 2027-01-19 | Location: Idaho&lt;br&gt;Post Date: 10/13/2026 Close Date: 12/01/2026 Anticipated Award Date: 12/15/2026</description>
@@ -511,6 +504,13 @@
       <description>Agency: LABOR | Stage: UPCOMING | Type: RFQ | Due: 2027-01-08 | Location: Idaho&lt;br&gt;Anticipated Post Date: 12/01/2026 Anticipated Close Date: 12/15/2026 Anticipated Award Date: 12/26/2026</description>
       <guid isPermaLink="false">idaho-purchasing-e0eb480316ef8d93</guid>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[44] RFP 1405 - IDVS Janitorial Services Pocatello</title>
+      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
+      <description>Agency: VETS | Stage: UPCOMING | Type: RFP | Due: 2027-01-14 | Location: Idaho&lt;br&gt;Anticipated Post Date: 10/07/2026 Anticipated Close Date: 11/02/2026 Anticipated Award Date: 12/30/2026</description>
+      <guid isPermaLink="false">idaho-purchasing-1eea9a07cada98be</guid>
+      <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[47] ITB 1392 - ITD Thermoplastic Roadway Markings</title>

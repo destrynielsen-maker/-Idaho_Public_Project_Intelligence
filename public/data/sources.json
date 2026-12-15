@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-14T18:37:35+00:00",
+  "generated_at": "2026-12-15T00:52:48+00:00",
   "collector_status": [
     {
       "source": "City of Boise",
       "status": "OK",
-      "records_seen": 3,
-      "qualifying_records": 3,
+      "records_seen": 4,
+      "qualifying_records": 4,
       "note": ""
     },
     {
       "source": "Idaho DPW",
       "status": "OK",
-      "records_seen": 103,
-      "qualifying_records": 103,
+      "records_seen": 104,
+      "qualifying_records": 104,
       "note": ""
     },
     {
@@ -25,8 +25,8 @@
     {
       "source": "Ada County",
       "status": "OK",
-      "records_seen": 3,
-      "qualifying_records": 3,
+      "records_seen": 2,
+      "qualifying_records": 2,
       "note": ""
     },
     {
