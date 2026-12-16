@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T12:32:36+00:00",
+  "generated_at": "2026-12-16T18:32:00+00:00",
   "collector_status": [
     {
       "source": "City of Boise",
       "status": "OK",
-      "records_seen": 4,
-      "qualifying_records": 4,
+      "records_seen": 3,
+      "qualifying_records": 3,
       "note": ""
     },
     {
@@ -32,8 +32,8 @@
     {
       "source": "ACHD",
       "status": "OK",
-      "records_seen": 7,
-      "qualifying_records": 7,
+      "records_seen": 8,
+      "qualifying_records": 8,
       "note": ""
     }
   ]

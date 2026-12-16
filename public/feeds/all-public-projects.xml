@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:32:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:32:03 +0000</lastBuildDate>
     <item>
       <title>[40] PADD - Cloud Solutions</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -672,6 +672,13 @@
       <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2027-01-14 | Location: Boise, Idaho&lt;br&gt;Boise Cemetery Memorial Road Edging/Statue ADA Access, Idaho Department of Veterans Services, Boise, Idaho</description>
       <guid isPermaLink="false">dpw-4eb0d6ac1820d80b</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[79] Lake Hazel Road Extension, Orchard Street to Eisenman Road</title>
+      <link>https://procurement.opengov.com/portal/achdidaho/projects/332561</link>
+      <description>Agency: Ada County Highway District | Stage: OPEN_BID | Type: PROCUREMENT | Due: 2027-01-15 | Location: Ada County, Idaho&lt;br&gt;The Ada County Highway District (ACHD) is soliciting Statements of Qualifications from qualified firms to provide design and consulting services for the extension of Lake Hazel Road from Orchard Street to Eisenman Road. The project includes work at the intersections of Lake Hazel Road with Orchard Street, Pleasant Valley Road, and Eisenman Road. The project also includes a roadway overpass crossing the railroad tracks.</description>
+      <guid isPermaLink="false">achd-cabab33270d97f21</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[80] Spare Inlet Pump (PRF 016)</title>
