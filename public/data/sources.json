@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:36:41+00:00",
+  "generated_at": "2026-12-16T12:32:36+00:00",
   "collector_status": [
     {
       "source": "City of Boise",
@@ -31,10 +31,10 @@
     },
     {
       "source": "ACHD",
-      "status": "ERROR",
-      "records_seen": 0,
-      "qualifying_records": 0,
-      "note": "HTTPError: 404 Client Error: Not Found for url: https://procurement.opengov.com/portal/embed/achdidaho/project-list?departmentId=all&status=open"
+      "status": "OK",
+      "records_seen": 7,
+      "qualifying_records": 7,
+      "note": ""
     }
   ]
 }
