@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:39:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:44:39 +0000</lastBuildDate>
     <item>
       <title>[25] RFP 717 - IDFG Website Rebuild</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -471,6 +471,13 @@
       <pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>[40] ITB 1520 - ITD Mini Excavator &amp; Backhoe Buy Back</title>
+      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
+      <description>Agency: ITD | Stage: UPCOMING | Type: ITB | Due: 2027-04-07 | Location: Idaho&lt;br&gt;/Anticipated Post Date: 02/01/2027 Anticipated Close Date: 02/26/2027 Anticipated Award Date: 03/19/2027</description>
+      <guid isPermaLink="false">idaho-purchasing-4e6eec3415e6ac55</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[40] RFP 1486 - WDC Adult &amp; Dislocated Worker Career Training</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
       <description>Agency: WDC | Stage: UPCOMING | Type: RFP | Due: 2027-04-23 | Location: Idaho&lt;br&gt;Anticipated Post Date: 01/28/2027 Anticipated Close Date: 02/18/2027 Anticipated Award Date: 04/06/2027</description>
@@ -490,13 +497,6 @@
       <description>Agency: ITD | Stage: UPCOMING | Type: FUTURE_SOLICITATION | Due: 2026-11-24 | Location: Idaho&lt;br&gt;Anticipated Award Date: 11/24/2026</description>
       <guid isPermaLink="false">idaho-purchasing-2eade579abec97e9</guid>
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[44] ITB 1431 - IDPR Snow Groomers</title>
-      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: IDPR | Stage: UPCOMING | Type: ITB | Due: 2026-12-30 | Location: Idaho&lt;br&gt;Anticipated Post Date: 10/26/2026 Anticipated Close Date: 11/20/2026 Anticipated Award Date: 12/30/2026</description>
-      <guid isPermaLink="false">idaho-purchasing-7f0fb8526a24e0ac</guid>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[44] RFQ 1477 - IDOL Parking Enforcement</title>
@@ -539,6 +539,13 @@
       <description>Agency: IDOC | Stage: UPCOMING | Type: RFP | Due: 2026-12-22 | Location: Idaho&lt;br&gt;Post Date: 07/13/2026 Anticipated Close Date: 09/02/2026 Anticipated Award Date: 10/22/2026</description>
       <guid isPermaLink="false">idaho-purchasing-4622fe00f1aa9d2e</guid>
       <pubDate>Fri, 27 Mar 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[48] ITB 1431 - IDPR Snow Groomers</title>
+      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
+      <description>Agency: IDPR | Stage: UPCOMING | Type: ITB | Due: 2026-12-30 | Location: Idaho&lt;br&gt;Anticipated Post Date: 10/26/2026 Anticipated Close Date: 11/20/2026 Anticipated Award Date: 12/30/2026</description>
+      <guid isPermaLink="false">idaho-purchasing-7f0fb8526a24e0ac</guid>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[50] ITB 1239 - Chinden Campus Building Automation Systems Maintenance</title>
