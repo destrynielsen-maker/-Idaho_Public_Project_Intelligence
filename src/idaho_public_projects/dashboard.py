@@ -286,6 +286,7 @@ function mountainTimestamp(raw){
 }
 function deadlineKind(r){
  if(!r.due_date)return 'Date not recorded';
+ if(r.source==='Idaho DPW' && r.stage==='CMGC_SOLICITATION')return 'Proposal deadline';
  if(r.source==='Idaho Purchasing')return 'Planning target (not a bid deadline)';
  if(r.stage==='BID_RESULTS')return 'Bid date on result';
  if(r.source==='Idaho DPW')return 'Recorded bid date';
@@ -312,6 +313,7 @@ function seenEvidence(r,asOf){
  return 'Retained; last observed '+mountainTimestamp(r.last_seen);
 }
 function stageEvidence(r){
+ if(r.source==='Idaho DPW' && r.stage==='CMGC_SOLICITATION')return 'CM/GC services solicitation. No contractor selection or award established.';
  if(r.source==='Idaho Purchasing' && /^(PADD|PA)\b/i.test(r.title||''))return 'Informational agreement; not a call for bids';
  if(r.stage==='BID_RESULTS')return 'Bid result; not award evidence';
  if(r.source==='Idaho Purchasing' && r.stage==='AWARDED' && r.status==='COMPLETED')return 'Source status completed; award unverified';
