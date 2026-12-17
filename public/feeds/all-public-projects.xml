@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:31:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:34:24 +0000</lastBuildDate>
     <item>
       <title>[40] PADD - Cloud Solutions</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -324,6 +324,13 @@
       <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>[54] Veterans Hone Expansion and Remodel, Idaho Division of Veterans Services, Lewiston, Idaho</title>
+      <link>https://dpw.idaho.gov/construction/</link>
+      <description>Agency: Idaho Division of Public Works | Stage: CMGC_SOLICITATION | Type: CMGC_SERVICES | Due: 2027-01-14 | Location: Lewiston, Idaho&lt;br&gt;Construction Manager/General Contractor Services. Proposal deadline 2027-01-14. No contractor selection or contract award established. Check the DPW listing for current documents and addenda. https://dpw.idaho.gov/construction/</description>
+      <guid isPermaLink="false">dpw-cmgc-3aa00206a71b795f</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[55] PADD - Weapons &amp; Threat Detection Equipment, Services, &amp; Other Solutions</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
       <description>Agency: ITS | Stage: UPCOMING | Type: FUTURE_SOLICITATION | Due: 2026-07-16 | Location: Idaho&lt;br&gt;Anticipated Award Date: 07/16/2026</description>
@@ -637,6 +644,13 @@
       <description>Agency: City of Boise | Stage: OPEN_BID | Type: SRFP | Due: 2026-11-25 | Location: Boise, Idaho&lt;br&gt;Open Lead research, engagement, planning, tool development, pilot support, evaluation, and dissemination for a 24 month initiative that creates a nationally adaptable Youth Library Wellness Hub Framework.</description>
       <guid isPermaLink="false">boise-5850de0a5308900c</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[78] Boise Cemetery Expansion, Idaho Department of Veteran Services, Boise, Idaho</title>
+      <link>https://dpw.idaho.gov/wp-content/uploads/2026/11/26603-RFQ-CMGC.pdf</link>
+      <description>Agency: Idaho Division of Public Works | Stage: CMGC_SOLICITATION | Type: RFQ | Due: 2027-01-05 | Location: Boise, Idaho&lt;br&gt;Construction Manager/General Contractor Services. Proposal deadline 2027-01-05. No contractor selection or contract award established. Check the DPW listing for current documents and addenda. https://dpw.idaho.gov/construction/</description>
+      <guid isPermaLink="false">dpw-cmgc-0b655caf38eeb363</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[79] Street Light Pole Replacement (CLP 206)</title>
