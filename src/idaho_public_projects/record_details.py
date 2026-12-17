@@ -6,6 +6,13 @@ RECORD_VIEW_JS = Path(__file__).with_name("record_view.js").read_text(encoding="
 PROJECT_LINKS_JS = r'''
 function projectEvidence(record){
   const canonical=RecordView.safeUrl(record.url);
+  if(record.source==='Idaho DPW' && record.stage==='CMGC_SOLICITATION'){
+    return RecordView.links([
+      {url:canonical,kind:'record'},
+      {url:record.details_url,kind:'report',note:'DPW addendum'},
+      {url:'https://dpw.idaho.gov/construction/',kind:'listing',note:'See Construction Manager/General Contractor Services.'}
+    ].filter(item=>item.kind!=='record'||item.url!=='https://dpw.idaho.gov/construction/'));
+  }
   const listing=['City of Boise','Idaho Purchasing'].includes(record.source)
     || (canonical && /\/construction\/?$/i.test(new URL(canonical).pathname));
   return RecordView.links([
@@ -46,7 +53,8 @@ async function showProject(){
   RecordView.appendLinks(get('record-evidence'),projectEvidence(record));
   get('record-description').textContent=RecordView.publicText(record.description)||'Not reported';
   const planning=record.source==='Idaho Purchasing',result=['BID_RESULTS','AWARDED'].includes(record.stage);
-  const dateLabel=planning?'Procurement planning target':result?'Reported bid / result date':'Reported bid cutoff';
+  const cmgc=record.source==='Idaho DPW' && record.stage==='CMGC_SOLICITATION';
+  const dateLabel=cmgc?'Proposal deadline':planning?'Procurement planning target':result?'Reported bid / result date':'Reported bid cutoff';
   const amount=record.estimated_value==null?null:new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(record.estimated_value);
   RecordView.fields(get('record-fields'),[
     ['Stable record ID',record.id],['Source',record.source],['Agency',record.agency],['Location',record.location],

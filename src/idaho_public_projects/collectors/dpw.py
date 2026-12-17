@@ -7,6 +7,7 @@ from ..models import Opportunity
 from ..utils import clean, http_get, parse_date, parse_money, stable_id
 
 URL = "https://dpw.idaho.gov/construction/"
+CMGC = "Construction Manager/General Contractor Services"
 
 
 def _find_heading(soup: BeautifulSoup, phrase: str):
@@ -22,7 +23,57 @@ def _location(title: str) -> str:
     return f"{clean(match.group(1))}, Idaho" if match else ""
 
 
-def parse_html(html: str) -> list[Opportunity]:
+def _cmgc_services(soup, required):
+    """DPW publishes service proposals in their own table, before the design-build section."""
+    heading = _find_heading(soup, CMGC)
+    if not heading and not required:
+        return []
+    table = heading.find_next(["table", "h2", "h3", "h4"]) if heading else None
+    if not table or table.name != "table":
+        raise ValueError("DPW CM/GC service listing is missing")
+    rows = table.find_all("tr")
+    headers = [clean(h.get_text(" ", strip=True)) for h in rows[0].find_all("th")] if rows else []
+    if headers != ["Submission Date", "Project Number", "Project Name"] or len(rows) < 2:
+        raise ValueError("DPW CM/GC submission columns or results changed")
+
+    projects = {}
+    for row in rows[1:]:
+        cells = row.find_all("td")
+        values = [clean(c.get_text(" ", strip=True)) for c in cells]
+        if len(rows) == 2 and " ".join(values).strip() == "No RFQs are available at this time.":
+            return []
+        if len(cells) != 3 or not re.fullmatch(r"\d{5}", values[1]):
+            raise ValueError("DPW CM/GC submission lacks a verified project number")
+        number = values[1]
+        due = parse_date(values[0])
+        links = cells[2].find_all("a", href=True)
+        title = clean(links[0].get_text(" ", strip=True)) if links else values[2]
+        if not due or not title or title.lower().startswith("addendum"):
+            raise ValueError(f"DPW CM/GC project {number} lacks a submission date or project title")
+
+        # Never fetch a third-party portal or promote its link to verified document evidence.
+        official = re.compile(rf"https://dpw\.idaho\.gov/wp-content/uploads/\d{{4}}/\d{{2}}/{number}-[\w.-]+\.pdf", re.I)
+        source = links[0]["href"] if links and official.fullmatch(links[0]["href"]) else URL
+        addenda = [a["href"] for a in links[1:] if official.fullmatch(a["href"])
+                   and re.fullmatch(r"Addendum\s+\d+", clean(a.get_text(" ", strip=True)), re.I)]
+        solicitation = Opportunity(
+            id=stable_id("dpw-cmgc", number, ""),
+            source="Idaho DPW", agency="Idaho Division of Public Works", title=title,
+            location=_location(title), stage="CMGC_SOLICITATION", status="LISTED",
+            solicitation_type="RFQ" if "-RFQ-" in source.upper() else "CMGC_SERVICES",
+            solicitation_number=number, due_date=due, url=source,
+            details_url=addenda[-1] if addenda and source != URL else "",
+            description=(
+                f"{CMGC}. Proposal deadline {due}. No contractor selection or contract award established. "
+                f"Check the DPW listing for current documents and addenda. {URL}"
+            ),
+        )
+        if projects.setdefault(number, solicitation) != solicitation:
+            raise ValueError(f"DPW CM/GC project {number} has conflicting listings")
+    return list(projects.values())
+
+
+def parse_html(html: str, *, require_cmgc: bool = False) -> list[Opportunity]:
     soup = BeautifulSoup(html, "html.parser")
     results: list[Opportunity] = []
 
@@ -55,6 +106,7 @@ def parse_html(html: str) -> list[Opportunity]:
                 )
             )
 
+    results.extend(_cmgc_services(soup, require_cmgc))
     results_heading = _find_heading(soup, "Recent Construction Bid Results")
     results_table = results_heading.find_next("table") if results_heading else None
     if results_table:
@@ -122,4 +174,4 @@ def parse_html(html: str) -> list[Opportunity]:
 
 
 def collect() -> list[Opportunity]:
-    return parse_html(http_get(URL))
+    return parse_html(http_get(URL), require_cmgc=True)

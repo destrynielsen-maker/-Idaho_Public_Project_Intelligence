@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 from datetime import datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from .classify import classify
 from .collectors import achd, ada_county, boise, dpw, purchasing
@@ -66,6 +67,15 @@ def run(data_path: Path = Path("data/opportunities.json")) -> tuple[dict, dict]:
     merged: dict[str, dict] = dict(history)
     for oid, row in current.items():
         merged[oid] = row.to_dict()
+
+    # A proposal deadline can lapse after DPW removes the listing. Retain the evidence
+    # and last observation. Do not infer an award, a successful bid or a project outcome.
+    if any(s["source"] == "Idaho DPW" and s["status"] == "OK" for s in statuses):
+        local_day = datetime.fromisoformat(now).astimezone(ZoneInfo("America/Boise")).date().isoformat()
+        for row in merged.values():
+            if (row.get("source") == "Idaho DPW" and row.get("stage") == "CMGC_SOLICITATION"
+                    and row.get("due_date") and row["due_date"] < local_day):
+                row["status"] = "DEADLINE_PASSED"
 
     opportunities = sorted(
         merged.values(),
