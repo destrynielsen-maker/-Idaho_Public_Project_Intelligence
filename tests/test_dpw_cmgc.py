@@ -2,6 +2,8 @@
 import json
 import os
 from pathlib import Path
+import shutil
+import subprocess
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
@@ -9,6 +11,7 @@ from xml.etree import ElementTree
 
 from idaho_public_projects import feeds, pipeline
 from idaho_public_projects.collectors import dpw
+from idaho_public_projects.dashboard import HTML
 
 
 HEADER = """<h3>Construction Manager/General Contractor Services</h3><table>
@@ -82,8 +85,22 @@ class CMGCServices(unittest.TestCase):
                 self.assertEqual(missing["opportunities"], [row])
                 expired, _ = pipeline.run(target)
                 previous = next(item for item in expired["opportunities"] if item["id"] == row["id"])
-                self.assertEqual(previous, {**row, "status": "CLOSED"})
+                self.assertEqual(previous, {**row, "status": "DEADLINE_PASSED"})
                 self.assertFalse(feeds._active(previous))
+
+    @unittest.skipUnless(shutil.which("node"), "Dashboard filter check requires Node")
+    def test_expired_proposal_is_neither_open_nor_a_result(self):
+        script = HTML[HTML.index("function isOpen"):HTML.index("function treasureValley")]
+        script += HTML[HTML.index("function stageEvidence"):HTML.index("function amountEvidence")]
+        script += """
+        const row = {source:'Idaho DPW',stage:'CMGC_SOLICITATION',status:'LISTED'};
+        const assert = require('node:assert/strict');
+        assert.ok(isOpen(row) && !isResult(row));
+        row.status = 'DEADLINE_PASSED';
+        assert.ok(!isOpen(row) && !isResult(row));
+        assert.match(stageEvidence(row), /deadline passed/);
+        """
+        subprocess.run(["node"], input=script, text=True, check=True, timeout=10)
 
     @unittest.skipUnless(os.getenv("GITHUB_HEAD_REF") == "collector/dpw-cmgc-procurement", "Hosted source acceptance")
     def test_official_controls_on_release_branch(self):

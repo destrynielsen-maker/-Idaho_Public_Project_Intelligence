@@ -75,7 +75,7 @@ def run(data_path: Path = Path("data/opportunities.json")) -> tuple[dict, dict]:
         for row in merged.values():
             if (row.get("source") == "Idaho DPW" and row.get("stage") == "CMGC_SOLICITATION"
                     and row.get("due_date") and row["due_date"] < local_day):
-                row["status"] = "CLOSED"
+                row["status"] = "DEADLINE_PASSED"
 
     opportunities = sorted(
         merged.values(),

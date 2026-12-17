@@ -246,7 +246,7 @@ let data=[],sortKey='score',sortDirection='desc',generatedAt='';
 
 function dateValue(value){if(!value)return 0;const s=String(value).slice(0,10);const t=Date.parse(/^\d{4}-\d{2}-\d{2}$/.test(s)?s+'T00:00:00':value);return Number.isNaN(t)?0:t}
 function dayStart(d=new Date()){return new Date(d.getFullYear(),d.getMonth(),d.getDate()).getTime()}
-function isOpen(r){return !['BID_RESULTS','AWARDED','CLOSED'].includes(String(r.stage||'').toUpperCase()) && !['RESULTS','CLOSED','AWARDED'].includes(String(r.status||'').toUpperCase())}
+function isOpen(r){return !['BID_RESULTS','AWARDED','CLOSED'].includes(String(r.stage||'').toUpperCase()) && !['RESULTS','CLOSED','AWARDED','DEADLINE_PASSED'].includes(String(r.status||'').toUpperCase())}
 function isResult(r){return ['BID_RESULTS','AWARDED'].includes(String(r.stage||'').toUpperCase()) || ['RESULTS','AWARDED'].includes(String(r.status||'').toUpperCase())}
 function treasureValley(r){return /boise|meridian|nampa|caldwell|eagle|kuna|star|garden city|middleton|ada county|canyon county/i.test([r.location,r.title,r.description].join(' '))}
 function bidderText(r){return (r.bidders||[]).map(b=>`${b.contractor||''} ${b.base_bid??''}`).join(' ')}
@@ -313,6 +313,7 @@ function seenEvidence(r,asOf){
  return 'Retained; last observed '+mountainTimestamp(r.last_seen);
 }
 function stageEvidence(r){
+ if(r.source==='Idaho DPW' && r.stage==='CMGC_SOLICITATION' && r.status==='DEADLINE_PASSED')return 'Proposal deadline passed. Outcome unverified.';
  if(r.source==='Idaho DPW' && r.stage==='CMGC_SOLICITATION')return 'CM/GC services solicitation. No contractor selection or award established.';
  if(r.source==='Idaho Purchasing' && /^(PADD|PA)\b/i.test(r.title||''))return 'Informational agreement; not a call for bids';
  if(r.stage==='BID_RESULTS')return 'Bid result; not award evidence';

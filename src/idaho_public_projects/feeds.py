@@ -16,7 +16,8 @@ def _dt(value: str):
 
 
 def _active(row: dict) -> bool:
-    return row.get("stage") not in {"CLOSED", "BID_RESULTS", "AWARDED"} and row.get("status") not in {"CLOSED", "RESULTS", "COMPLETED"}
+    return (row.get("stage") not in {"CLOSED", "BID_RESULTS", "AWARDED"}
+            and row.get("status") not in {"CLOSED", "RESULTS", "COMPLETED", "DEADLINE_PASSED"})
 
 
 def _treasure(row: dict) -> bool:
