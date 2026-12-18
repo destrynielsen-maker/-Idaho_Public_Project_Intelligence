@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:34:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:31:51 +0000</lastBuildDate>
     <item>
       <title>[25] RFP 717 - IDFG Website Rebuild</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -714,6 +714,13 @@
       <description>Agency: Idaho Division of Public Works | Stage: BID_RESULTS | Type: BID_RESULT | Due: 2026-08-20 | Location: Moscow, Idaho&lt;br&gt;Bid results: J. Addington — $968,000; Mangum Construction — $1,026,350; Ginno Construction — $1,064,000</description>
       <guid isPermaLink="false">dpw-result-8ce6820db41ab1e4</guid>
       <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[62] Eames Bldg. Replace Sprinkler Piping, Idaho State University, Pocatello, Idaho</title>
+      <link>https://dpw.idaho.gov/construction/</link>
+      <description>Agency: Idaho Division of Public Works | Stage: BID_RESULTS | Type: BID_RESULT | Due: 2026-12-08 | Location: Pocatello, Idaho&lt;br&gt;Bid results: Construction Services — $593,725</description>
+      <guid isPermaLink="false">dpw-result-d8d56964257f4d87</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[64] MPCB Generator Backup Power, Boise State University, Boise, Idaho</title>
