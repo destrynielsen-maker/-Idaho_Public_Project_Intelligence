@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:31:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:40:43 +0000</lastBuildDate>
     <item>
       <title>[40] PADD - Cloud Solutions</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -84,13 +84,6 @@
       <description>Agency: LABOR | Stage: UPCOMING | Type: RFQ | Due: 2026-11-20 | Location: Idaho&lt;br&gt;Anticipated Post Date: 10/13/2026 Anticipated Close Date: 10/27/2026 Anticipated Award Date: 11/20/2026</description>
       <guid isPermaLink="false">idaho-purchasing-349db580b6c98593</guid>
       <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] RFQ 1435 - ADM Lewiston Landscape &amp; Snow Removal</title>
-      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: ADM | Stage: UPCOMING | Type: RFQ | Due: 2026-11-24 | Location: Idaho&lt;br&gt;Post Date: 9/30/2026 Close Date: 10/16/2026 Award Date: 10/27/2026</description>
-      <guid isPermaLink="false">idaho-purchasing-c8ace582c3bcb597</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[40] PADD - Terex Aerial work-platforms and digger derricks, advanced mixers</title>
@@ -193,7 +186,7 @@
     <item>
       <title>[40] ITB 1458 - IDFG Semi-Truck Cab &amp; Chassis</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: IDFG | Stage: UPCOMING | Type: ITB | Due: 2027-01-28 | Location: Idaho&lt;br&gt;Post Date: 11/30/2026 Anticipated Close Date: 12/31/2026 Anticipated Award Date: 01/10/2027</description>
+      <description>Agency: IDFG | Stage: UPCOMING | Type: ITB | Due: 2027-01-28 | Location: Idaho&lt;br&gt;Post Date: 11/30/2026 Anticipated Close Date: 12/28/2026 Anticipated Award Date: 01/10/2027</description>
       <guid isPermaLink="false">idaho-purchasing-2fdfe3835c2fd3af</guid>
       <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
     </item>
@@ -277,7 +270,7 @@
     <item>
       <title>[44] RFQ 1477 - IDOL Parking Enforcement</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: LABOR | Stage: UPCOMING | Type: RFQ | Due: 2027-01-08 | Location: Idaho&lt;br&gt;Anticipated Post Date: 12/01/2026 Anticipated Close Date: 12/15/2026 Anticipated Award Date: 12/26/2026</description>
+      <description>Agency: LABOR | Stage: UPCOMING | Type: RFQ | Due: 2027-01-08 | Location: Idaho&lt;br&gt;Post Date: 11/30/2026 Close Date: 12/14/2026 Anticipated Award Date: 12/23/2026</description>
       <guid isPermaLink="false">idaho-purchasing-e0eb480316ef8d93</guid>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
     </item>
@@ -469,6 +462,13 @@
       <description>Agency: Ada County | Stage: OPEN_BID | Type: RFQ | Due: 2026-11-13 | Location: Ada County, Idaho&lt;br&gt;Ada County public procurement opportunity: Ada County Landfill Pre-Approved List for Professional Engineering and Environmental Consulting Services</description>
       <guid isPermaLink="false">ada-county-389c03a921589350</guid>
       <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[75] City of Boise SSFA Planning and Demonstration: Fairview Avenue Safe Mobility Demonstration Project</title>
+      <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
+      <description>Agency: City of Boise | Stage: OPEN_BID | Type: RFQ | Due: 2027-01-27 | Location: Boise, Idaho&lt;br&gt;Open The City of Boise is seeking a qualified consultant to support the Fairview Avenue Safe Mobility Demonstration Project, funded through the Federal Highway Administration's (FHWA) Safe Streets and Road</description>
+      <guid isPermaLink="false">boise-399b09962aa522a3</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[78] Boise Cemetery Expansion, Idaho Department of Veteran Services, Boise, Idaho</title>

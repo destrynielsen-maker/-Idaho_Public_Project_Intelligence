@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:31:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:40:43 +0000</lastBuildDate>
     <item>
       <title>[25] RFP 717 - IDFG Website Rebuild</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -168,6 +168,13 @@
       <description>Agency: DHW | Stage: AWARDED | Type: FUTURE_SOLICITATION | Due: 2026-11-20 | Location: Idaho&lt;br&gt;Anticipated Award Date: 11/20/2026</description>
       <guid isPermaLink="false">idaho-purchasing-793e8e6abc1792bf</guid>
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] RFQ 1435 - ADM Lewiston Landscape &amp; Snow Removal</title>
+      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
+      <description>Agency: ADM | Stage: AWARDED | Type: RFQ | Due: 2026-11-24 | Location: Idaho&lt;br&gt;Post Date: 9/30/2026 Close Date: 10/16/2026 Award Date: 10/27/2026</description>
+      <guid isPermaLink="false">idaho-purchasing-c8ace582c3bcb597</guid>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[25] ITB 1223 - ISHS Stricker Landscape &amp; Lawncare Maintenance</title>
@@ -833,6 +840,13 @@
       <description>Agency: Idaho Division of Public Works | Stage: BID_RESULTS | Type: BID_RESULT | Due: 2026-12-03 | Location: &lt;br&gt;Bid results: Burton Construction — $199,648; Barrier Building — $198,360; Burr Build — $196,800; McAlvain — $198,014; Starr Corp — $194,860; Veritas Facility — $191,480; Optimum Build Group — $192,400; Petersen Brothers — $198,200; JP2 Construction — $205,800; Triple G — $195,960; Andersen Construction — $203,500; Hellmann Construction — $195,620</description>
       <guid isPermaLink="false">dpw-result-807db7e2f20a78a8</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[74] LABS Campus Wide Int/Ext Lighting Ugrades, Department of Health and Welfare, Boise, Idaho</title>
+      <link>https://dpw.idaho.gov/construction/</link>
+      <description>Agency: Idaho Division of Public Works | Stage: BID_RESULTS | Type: BID_RESULT | Due: 2026-12-17 | Location: Boise, Idaho&lt;br&gt;Bid results: Carson Electric, LLC — $391,778; West Ridge Energy, LLC — $331,500; Power Plus Inc. — $279,907; Stroth General, LLC — $633,000; Payette River Elec. — $318,530; Quality Electric Inc. — $425,960</description>
+      <guid isPermaLink="false">dpw-result-ba10293c7218b392</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[82] Renovate Admin H.Q. Ofc, State St, Idaho Transportation Department, Boise, Idaho</title>

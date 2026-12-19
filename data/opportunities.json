@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:31:48+00:00",
+  "generated_at": "2026-12-19T00:40:40+00:00",
   "opportunities": [
     {
       "id": "achd-17a8c3b33d2cea1f",
@@ -417,14 +417,14 @@
       "updated_date": "",
       "status": "OPEN",
       "url": "https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise",
-      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23CDjOXJhk0Meo%2Bwe%2FKynDepjn9rajqDvOMPdeu6xNypf5Drt6VYEhPS2gt%2FEIRmeOCHLprvST7I%2FX5oOKFhi%2FmTA0Xr6PH7iwcBO1ziLbJ0k2AK0q3EmNUwmZgs2Vl5%2BRL0Z%2FQldeGqu%2FraSSFyCCmkhRCiiz5f1BfA%3D%3D&tmstmp=1797618708478",
+      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23CCJsI4c8AqI5%2F2LRxfpbVgtwMkP%2F%2FlEjCcG2e3CamJ0jK6MvymtgUF75hrnkd9m2vuY1SPSyRvkzgFqGk4%2Bsw7nOk%2BK5VXJuart39ouGXJvTJn2m1c53xjDkV6M2VxXg4vGX58%2FynntzzwPtyFrR92MQSJ5ojP80kA%3D%3D&tmstmp=1797640840850",
       "contact": "rgould@cityofboise.org, tleatham@cityofboise.org",
       "category": "BUILDING",
       "score": 86,
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-24T18:31:57+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-ed85b483f242dfdf",
@@ -724,7 +724,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-15T00:52:48+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-6c25669342f9db6e",
@@ -749,7 +749,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-10-30T22:33:51+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-55e3ef0cebe27bd3",
@@ -861,7 +861,7 @@
         }
       ],
       "first_seen": "2026-11-26T00:45:20+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-d989b97af1014839",
@@ -903,7 +903,7 @@
         }
       ],
       "first_seen": "2026-11-30T18:34:26+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-01000ad8446d1c5a",
@@ -1073,7 +1073,7 @@
         }
       ],
       "first_seen": "2026-09-22T17:08:34+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-61fc2a9825d62353",
@@ -1127,7 +1127,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-93aa9d98bc52f813",
@@ -1181,7 +1181,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-f1d5b352488e3977",
@@ -1219,7 +1219,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-7a89cbe3101e64e6",
@@ -1265,7 +1265,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-13ad4fee7e27469c",
@@ -1311,7 +1311,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-406c101aa8e77231",
@@ -1377,7 +1377,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-bb43a09e04f5d57a",
@@ -1411,7 +1411,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-67ae9d0740d843c5",
@@ -1461,7 +1461,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-10e8110400299609",
@@ -1511,7 +1511,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-b993ef3846fe9a31",
@@ -1581,7 +1581,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-fe28f9c4a49bb55b",
@@ -1619,7 +1619,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "boise-79ba78a8a3710809",
@@ -1694,7 +1694,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-16T18:32:00+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-4eb0d6ac1820d80b",
@@ -1719,7 +1719,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-11T18:36:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "achd-99aaf70aa80cdb19",
@@ -1744,7 +1744,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-08T18:32:26+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "achd-6ee4151af5ce890c",
@@ -1769,7 +1769,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-08T18:32:26+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "achd-26c973c7fb90d501",
@@ -1794,7 +1794,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-08T18:32:26+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "boise-68debd54f76df7c2",
@@ -1812,14 +1812,14 @@
       "updated_date": "",
       "status": "OPEN",
       "url": "https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise",
-      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23CO%2Bw%2F0zzFs1Hi2MCUT%2BgwOd7uws1gakTlSH09PcB4pnzVsighuja%2F70iwKPFUmpQ3V7Vq0qR82Ae2BEtXKSsGMZXsmgekWZh8gjPKR5CcTeNueoA5Yk%2BbuO%2FUvQEQ7lqH4D2dhv8%2F2YPHJsun5zQT46hfQp9JWO1hw%3D%3D&tmstmp=1797618708479",
+      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23CPfZ7CAjC2pFEn1ZqiQ8F8OY2Kalc3rsW41NirNg9uRnEUKjzXM3inQvEO4T7OQgZwUAqUNoXlbfkX7PKwYKJD2Q4yJbDwAtAAeiYXKpc%2BiGqCb3%2FzL8y%2FGMoJg9%2BOKgodhh8zZ%2Fvjbjh4gxqMW%2F21ZVBszn2A%2BOkQ%3D%3D&tmstmp=1797640840852",
       "contact": "rgould@cityofboise.org, tleatham@cityofboise.org",
       "category": "CIVIL",
       "score": 79,
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-28T00:44:29+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-cmgc-0b655caf38eeb363",
@@ -1844,7 +1844,82 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-17T18:34:20+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
+    },
+    {
+      "id": "boise-399b09962aa522a3",
+      "source": "City of Boise",
+      "title": "City of Boise SSFA Planning and Demonstration: Fairview Avenue Safe Mobility Demonstration Project",
+      "agency": "City of Boise",
+      "description": "Open The City of Boise is seeking a qualified consultant to support the Fairview Avenue Safe Mobility Demonstration Project, funded through the Federal Highway Administration's (FHWA) Safe Streets and Road",
+      "location": "Boise, Idaho",
+      "stage": "OPEN_BID",
+      "solicitation_type": "RFQ",
+      "solicitation_number": "RFQ2027-010",
+      "posted_date": "2026-12-18",
+      "open_date": "2026-12-18",
+      "due_date": "2027-01-27",
+      "updated_date": "",
+      "status": "OPEN",
+      "url": "https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise",
+      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23CNCedFo3RWMAICnvETuf2rQA0D84HyXZ4S3mmFu9fDC1zbeL9GMd1oXBJLnUe4HNBTlzAiXxuVHDid08OzB5G%2Bq7XEzjiUD6T9L3y3xVvhQIjNIVJTbs0Gke0l%2Bp5fKMKHkEoWi2KZd5O59u7B2IEyg330bR1kV3lA%3D%3D&tmstmp=1797640840850",
+      "contact": "jmerry@cityofboise.org",
+      "category": "CIVIL",
+      "score": 75,
+      "estimated_value": null,
+      "bidders": [],
+      "first_seen": "2026-12-19T00:40:40+00:00",
+      "last_seen": "2026-12-19T00:40:40+00:00"
+    },
+    {
+      "id": "dpw-result-ba10293c7218b392",
+      "source": "Idaho DPW",
+      "title": "LABS Campus Wide Int/Ext Lighting Ugrades, Department of Health and Welfare, Boise, Idaho",
+      "agency": "Idaho Division of Public Works",
+      "description": "Bid results: Carson Electric, LLC — $391,778; West Ridge Energy, LLC — $331,500; Power Plus Inc. — $279,907; Stroth General, LLC — $633,000; Payette River Elec. — $318,530; Quality Electric Inc. — $425,960",
+      "location": "Boise, Idaho",
+      "stage": "BID_RESULTS",
+      "solicitation_type": "BID_RESULT",
+      "solicitation_number": "26354",
+      "posted_date": "",
+      "open_date": "",
+      "due_date": "2026-12-17",
+      "updated_date": "",
+      "status": "RESULTS",
+      "url": "https://dpw.idaho.gov/construction/",
+      "details_url": "https://dpw.idaho.gov/construction/",
+      "contact": "",
+      "category": "BUILDING",
+      "score": 74,
+      "estimated_value": 279907.0,
+      "bidders": [
+        {
+          "contractor": "Carson Electric, LLC",
+          "base_bid": 391777.51
+        },
+        {
+          "contractor": "West Ridge Energy, LLC",
+          "base_bid": 331500.0
+        },
+        {
+          "contractor": "Power Plus Inc.",
+          "base_bid": 279907.0
+        },
+        {
+          "contractor": "Stroth General, LLC",
+          "base_bid": 633000.0
+        },
+        {
+          "contractor": "Payette River Elec.",
+          "base_bid": 318530.0
+        },
+        {
+          "contractor": "Quality Electric Inc.",
+          "base_bid": 425960.0
+        }
+      ],
+      "first_seen": "2026-12-19T00:40:40+00:00",
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-807db7e2f20a78a8",
@@ -1930,7 +2005,7 @@
         }
       ],
       "first_seen": "2026-12-05T00:44:58+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-5a37f49c7bd353a7",
@@ -1972,7 +2047,7 @@
         }
       ],
       "first_seen": "2026-11-04T19:57:26+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-de51e23de280343e",
@@ -2010,7 +2085,7 @@
         }
       ],
       "first_seen": "2026-10-09T18:27:22+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-eb8a8168a311586f",
@@ -2048,7 +2123,7 @@
         }
       ],
       "first_seen": "2026-10-20T21:47:15+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-6c0a78b594adf31a",
@@ -2094,7 +2169,7 @@
         }
       ],
       "first_seen": "2026-10-02T22:26:37+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-acd720dcc48a1661",
@@ -2124,7 +2199,7 @@
         }
       ],
       "first_seen": "2026-10-01T22:49:51+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-afc4687f7e9ada1e",
@@ -2170,7 +2245,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-ce0312540b71f11c",
@@ -2216,7 +2291,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-9c79bf34a3128e67",
@@ -2254,7 +2329,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-382db0a3f23e0264",
@@ -2304,7 +2379,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-c3d9327cb5e15f38",
@@ -2354,7 +2429,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-582e492e079b8635",
@@ -2388,7 +2463,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-fe8fee98bc036ec9",
@@ -2438,7 +2513,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-23d8c99c24f75c29",
@@ -2488,7 +2563,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-c9ecd873b207c48c",
@@ -2526,7 +2601,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "boise-5850de0a5308900c",
@@ -3026,7 +3101,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-917044f5fa0c82ed",
@@ -3241,7 +3316,7 @@
       "posted_date": "2025-11-14",
       "open_date": "2025-11-14",
       "due_date": "2026-07-31",
-      "updated_date": "2026-12-14",
+      "updated_date": "2026-12-18",
       "status": "ON TRACK",
       "url": "https://purchasing.idaho.gov/open-and-future-solicitations/",
       "details_url": "",
@@ -3251,7 +3326,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-09-03T04:51:44+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-7cb2f46018ff2f9e",
@@ -3293,7 +3368,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-59910480abec4de2",
@@ -3368,7 +3443,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-08T18:32:26+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-d8d56964257f4d87",
@@ -3398,7 +3473,7 @@
         }
       ],
       "first_seen": "2026-12-18T18:31:48+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-146aeba84346cf16",
@@ -3498,7 +3573,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-03T18:41:06+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-9826a1d38a560ea2",
@@ -3598,7 +3673,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-25T00:46:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-bae190359d59f60f",
@@ -3811,7 +3886,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-7bb6aefe6e4f2783",
@@ -3889,7 +3964,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-1999d304fafa3fb1",
@@ -3939,7 +4014,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-5abd47e4022d9d39",
@@ -3989,7 +4064,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-ff1986cbfac5c81b",
@@ -4071,7 +4146,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-95244709e0bfa086",
@@ -4105,7 +4180,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-4c57456222e8d96a",
@@ -4139,7 +4214,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-3f7b16ebd8fe2c24",
@@ -4181,7 +4256,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-5e2b54e4b7a92ec0",
@@ -4223,7 +4298,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-a62dd89d684c5027",
@@ -4265,7 +4340,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-d8a5ad7a81b43963",
@@ -4303,7 +4378,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-e586c37d204775bc",
@@ -4341,7 +4416,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-8e21cbb5bbbf5339",
@@ -4387,7 +4462,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-bc803de318c30939",
@@ -4425,7 +4500,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-e61d9f8f2bb153bb",
@@ -4471,7 +4546,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-1ae8bc168e3b08f5",
@@ -4533,7 +4608,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "boise-1caf896c66be3aec",
@@ -4551,14 +4626,14 @@
       "updated_date": "",
       "status": "OPEN",
       "url": "https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise",
-      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23CBx%2FTc5btu2lOVttoKH7wdbPhaZ5wpONkyHuQ8KEyuBujZFZjbyOa1FQrZL20R8BqOqcqoiDx2xH59PZwfiNmgqVwhrK5xN86DhVmTKAPesBiRsu9%2Fa%2F5bsEMIefXaw%2Fc6sFGjImRnjDT9PtIF%2FJiVj2AhnAUIcWiw%3D%3D&tmstmp=1797618708478",
+      "details_url": "https://app01.jaggaer.com/apps/Router/ViewSourcingEvent?AuthToken=1%3AAES2%23CIN%2FddZWIpA%2F%2F9jp38BGUfANRra8LgWc%2FrZZGZOBb83d1mc9tBv7niuGA64c2vNbQ2aH45t5ZJvLuunJx7Sv%2BHrJAlenBdOLi0Fwoc5zlCqzET3MGWPYAum%2B7gAq2ZnXpDoJrf1oniQkmS9Y1%2BhOmQGBf8D4xAK5dA%3D%3D&tmstmp=1797640840851",
       "contact": "rgould@cityofboise.org, tleatham@cityofboise.org",
       "category": "OTHER",
       "score": 61,
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-15T00:52:48+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-f981456f25eaae7d",
@@ -4658,7 +4733,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-10-01T06:21:24+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-f52bbcd2b94707d3",
@@ -4673,7 +4748,7 @@
       "posted_date": "2026-10-13",
       "open_date": "2026-10-13",
       "due_date": "2026-11-24",
-      "updated_date": "2026-12-14",
+      "updated_date": "2026-12-18",
       "status": "ON TRACK",
       "url": "https://purchasing.idaho.gov/open-and-future-solicitations/",
       "details_url": "",
@@ -4683,7 +4758,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-10-14T05:11:55+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-f5d41f35caaabde3",
@@ -4733,7 +4808,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-03T07:05:43+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-0c4b5f4351e409df",
@@ -4773,7 +4848,7 @@
       "posted_date": "2026-10-13",
       "open_date": "2026-10-13",
       "due_date": "2026-11-24",
-      "updated_date": "2026-12-11",
+      "updated_date": "2026-12-18",
       "status": "ON TRACK",
       "url": "https://purchasing.idaho.gov/open-and-future-solicitations/",
       "details_url": "",
@@ -4783,7 +4858,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-10-14T05:11:55+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-6813e48fb181b7bc",
@@ -4808,7 +4883,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-07T06:21:57+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-35a6465e3ff65b52",
@@ -4833,7 +4908,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-10T07:36:49+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-1f6069be1cad379a",
@@ -4858,7 +4933,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-10T07:36:49+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-8026986f72d6462d",
@@ -4873,7 +4948,7 @@
       "posted_date": "2026-10-13",
       "open_date": "2026-10-13",
       "due_date": "2026-11-24",
-      "updated_date": "2026-12-11",
+      "updated_date": "2026-12-18",
       "status": "ON TRACK",
       "url": "https://purchasing.idaho.gov/open-and-future-solicitations/",
       "details_url": "",
@@ -4883,7 +4958,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-17T08:17:58+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-7cde8b85c7c92961",
@@ -4933,7 +5008,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-cmgc-3aa00206a71b795f",
@@ -4958,7 +5033,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-17T18:34:20+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-d4d01eac0e9c6e8a",
@@ -4996,7 +5071,7 @@
         }
       ],
       "first_seen": "2026-12-05T00:44:58+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-246a0d1515901bad",
@@ -5038,7 +5113,7 @@
         }
       ],
       "first_seen": "2026-12-09T00:45:47+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-ce4825399724cdbe",
@@ -5072,7 +5147,7 @@
         }
       ],
       "first_seen": "2026-12-05T00:44:58+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-8a9204a2d65253aa",
@@ -5114,7 +5189,7 @@
         }
       ],
       "first_seen": "2026-12-09T00:45:47+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-796f806dc887012f",
@@ -5184,7 +5259,7 @@
         }
       ],
       "first_seen": "2026-12-09T00:45:47+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-cba63dc3e78e1ae7",
@@ -5230,7 +5305,7 @@
         }
       ],
       "first_seen": "2026-12-05T00:44:58+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-c04d045ace966414",
@@ -5268,7 +5343,7 @@
         }
       ],
       "first_seen": "2026-10-13T23:00:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-d521825eb4bf2412",
@@ -5302,7 +5377,7 @@
         }
       ],
       "first_seen": "2026-10-08T18:57:16+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-4ab35c49f385944a",
@@ -5352,7 +5427,7 @@
         }
       ],
       "first_seen": "2026-09-30T22:28:20+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-5248fbdc9241c51d",
@@ -5398,7 +5473,7 @@
         }
       ],
       "first_seen": "2026-09-30T22:28:20+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-d6fcbb29878a8701",
@@ -5423,7 +5498,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-27T22:28:40+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-335bc68c5c57c72c",
@@ -5469,7 +5544,7 @@
         }
       ],
       "first_seen": "2026-09-03T21:13:07+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-7078f73a0dde7c86",
@@ -5507,7 +5582,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-3b916193d31e1f2e",
@@ -5545,7 +5620,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-40350dabb8ff3ea9",
@@ -5579,7 +5654,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-80cc81e1b3432319",
@@ -5617,7 +5692,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-0f76506b2f7c5d7b",
@@ -5655,7 +5730,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-ef00e44409ba1f73",
@@ -5697,7 +5772,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-447a0085c566ce37",
@@ -5735,7 +5810,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-e903a776aa594912",
@@ -5769,7 +5844,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-984d9472d742df11",
@@ -5827,7 +5902,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-51efcdbabc094b15",
@@ -5865,7 +5940,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-684f1f1d7f7d5f34",
@@ -5911,7 +5986,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-5b88f17270865f90",
@@ -5945,7 +6020,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-1721660f94b4a0a5",
@@ -5979,7 +6054,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-527c4aede4c6e71c",
@@ -6017,7 +6092,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-9cd46fe63ee546a3",
@@ -6071,7 +6146,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-c1e5cf7e18faff72",
@@ -6121,7 +6196,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-45972a690e9a319d",
@@ -6167,7 +6242,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-c6426101e04871dd",
@@ -6221,7 +6296,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-2833db2c2bd9aab6",
@@ -6267,7 +6342,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-e0aa926b8c3a96f9",
@@ -6292,7 +6367,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-87f654c4476b8211",
@@ -6351,7 +6426,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-28a29f4094f5f7e8",
@@ -6385,7 +6460,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-1d99b77dca92bdf1",
@@ -6415,7 +6490,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-ec2ebee686999097",
@@ -6457,7 +6532,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-bc781ac8683cb929",
@@ -6512,7 +6587,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-10-09T06:29:11+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-7f0fb8526a24e0ac",
@@ -6537,7 +6612,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-09-09T04:59:39+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-4622fe00f1aa9d2e",
@@ -6552,7 +6627,7 @@
       "posted_date": "2026-03-27",
       "open_date": "2026-03-27",
       "due_date": "2026-12-22",
-      "updated_date": "2026-12-17",
+      "updated_date": "2026-12-18",
       "status": "ON TRACK",
       "url": "https://purchasing.idaho.gov/open-and-future-solicitations/",
       "details_url": "",
@@ -6562,7 +6637,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-ec2c6b1c49f23af1",
@@ -6712,14 +6787,14 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-e0eb480316ef8d93",
       "source": "Idaho Purchasing",
       "title": "RFQ 1477 - IDOL Parking Enforcement",
       "agency": "LABOR",
-      "description": "Anticipated Post Date: 12/01/2026 Anticipated Close Date: 12/15/2026 Anticipated Award Date: 12/26/2026",
+      "description": "Post Date: 11/30/2026 Close Date: 12/14/2026 Anticipated Award Date: 12/23/2026",
       "location": "Idaho",
       "stage": "UPCOMING",
       "solicitation_type": "RFQ",
@@ -6727,7 +6802,7 @@
       "posted_date": "2026-10-27",
       "open_date": "2026-10-27",
       "due_date": "2027-01-08",
-      "updated_date": "2026-12-04",
+      "updated_date": "2026-12-18",
       "status": "ON TRACK",
       "url": "https://purchasing.idaho.gov/open-and-future-solicitations/",
       "details_url": "",
@@ -6737,7 +6812,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-06T07:09:59+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-2eade579abec97e9",
@@ -6812,7 +6887,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-18T00:41:51+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-99d92757053f1da2",
@@ -6827,7 +6902,7 @@
       "posted_date": "2026-11-19",
       "open_date": "2026-11-19",
       "due_date": "2027-04-23",
-      "updated_date": "2026-12-04",
+      "updated_date": "2026-12-18",
       "status": "ON TRACK",
       "url": "https://purchasing.idaho.gov/open-and-future-solicitations/",
       "details_url": "",
@@ -6837,7 +6912,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-21T00:44:02+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-4e6eec3415e6ac55",
@@ -6852,7 +6927,7 @@
       "posted_date": "2026-12-14",
       "open_date": "2026-12-15",
       "due_date": "2027-04-07",
-      "updated_date": "2026-12-14",
+      "updated_date": "2026-12-18",
       "status": "ON TRACK",
       "url": "https://purchasing.idaho.gov/open-and-future-solicitations/",
       "details_url": "",
@@ -6862,7 +6937,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-12-16T00:44:36+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-a90bfbcae31e4eb3",
@@ -6887,7 +6962,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-18T00:46:21+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-cb75d2f226a69b72",
@@ -6912,7 +6987,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-b2726d2ee1343586",
@@ -6937,7 +7012,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-cbc5826cd7a5139b",
@@ -6962,7 +7037,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-20T00:44:03+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-355b27e3f3cde0d2",
@@ -7002,7 +7077,7 @@
       "posted_date": "2026-09-02",
       "open_date": "2026-09-02",
       "due_date": "2027-02-04",
-      "updated_date": "2026-12-04",
+      "updated_date": "2026-12-18",
       "status": "ON TRACK",
       "url": "https://purchasing.idaho.gov/open-and-future-solicitations/",
       "details_url": "",
@@ -7012,14 +7087,14 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-09-17T05:07:23+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-2fdfe3835c2fd3af",
       "source": "Idaho Purchasing",
       "title": "ITB 1458 - IDFG Semi-Truck Cab & Chassis",
       "agency": "IDFG",
-      "description": "Post Date: 11/30/2026 Anticipated Close Date: 12/31/2026 Anticipated Award Date: 01/10/2027",
+      "description": "Post Date: 11/30/2026 Anticipated Close Date: 12/28/2026 Anticipated Award Date: 01/10/2027",
       "location": "Idaho",
       "stage": "UPCOMING",
       "solicitation_type": "ITB",
@@ -7027,7 +7102,7 @@
       "posted_date": "2026-10-07",
       "open_date": "2026-10-07",
       "due_date": "2027-01-28",
-      "updated_date": "2026-12-04",
+      "updated_date": "2026-12-18",
       "status": "ON TRACK",
       "url": "https://purchasing.idaho.gov/open-and-future-solicitations/",
       "details_url": "",
@@ -7037,7 +7112,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-10-08T06:27:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-7f69334446836625",
@@ -7087,7 +7162,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-10-29T06:13:08+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-8281e8f0dafa17a8",
@@ -7112,7 +7187,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-09-03T04:51:44+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-e13c7bbe63368699",
@@ -7137,7 +7212,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-09-04T04:54:49+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-065ee92c03ce2a8a",
@@ -7162,7 +7237,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-07T06:21:57+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-027a87a4205f5bac",
@@ -7187,7 +7262,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-10-01T06:21:24+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-cdd3554d8dd05372",
@@ -7262,7 +7337,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-07T06:21:57+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-8ce0c8dadc6f663c",
@@ -7287,7 +7362,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-07T06:21:57+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-658cb2e5ea6a3a6e",
@@ -7312,7 +7387,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-07T06:21:57+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-caf311eba2ef1f49",
@@ -7337,7 +7412,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-07T06:21:57+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-c09eeb809deb2f9d",
@@ -7352,7 +7427,7 @@
       "posted_date": "2026-10-13",
       "open_date": "2026-10-13",
       "due_date": "2026-11-24",
-      "updated_date": "2026-12-11",
+      "updated_date": "2026-12-18",
       "status": "ON TRACK",
       "url": "https://purchasing.idaho.gov/open-and-future-solicitations/",
       "details_url": "",
@@ -7362,7 +7437,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-10-14T05:11:55+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-d95c2a5554895fee",
@@ -7377,7 +7452,7 @@
       "posted_date": "2026-10-13",
       "open_date": "2026-10-13",
       "due_date": "2026-11-24",
-      "updated_date": "2026-12-14",
+      "updated_date": "2026-12-18",
       "status": "ON TRACK",
       "url": "https://purchasing.idaho.gov/open-and-future-solicitations/",
       "details_url": "",
@@ -7387,32 +7462,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-10-14T05:11:55+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
-    },
-    {
-      "id": "idaho-purchasing-c8ace582c3bcb597",
-      "source": "Idaho Purchasing",
-      "title": "RFQ 1435 - ADM Lewiston Landscape & Snow Removal",
-      "agency": "ADM",
-      "description": "Post Date: 9/30/2026 Close Date: 10/16/2026 Award Date: 10/27/2026",
-      "location": "Idaho",
-      "stage": "UPCOMING",
-      "solicitation_type": "RFQ",
-      "solicitation_number": "RFQ 1435",
-      "posted_date": "2026-09-10",
-      "open_date": "2026-09-10",
-      "due_date": "2026-11-24",
-      "updated_date": "2026-12-11",
-      "status": "ON TRACK",
-      "url": "https://purchasing.idaho.gov/open-and-future-solicitations/",
-      "details_url": "",
-      "contact": "",
-      "category": "OTHER",
-      "score": 40,
-      "estimated_value": null,
-      "bidders": [],
-      "first_seen": "2026-09-11T04:59:25+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-349db580b6c98593",
@@ -7437,7 +7487,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-09-09T04:59:39+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-49bcf21906dbe58c",
@@ -7462,7 +7512,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-09aec30bccde4b50",
@@ -7487,7 +7537,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-07T06:21:57+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-b18748b0320070d9",
@@ -7512,7 +7562,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-11T06:55:15+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-5567b343f7bc29b0",
@@ -7552,7 +7602,7 @@
       "posted_date": "2026-08-12",
       "open_date": "2026-08-12",
       "due_date": "2026-10-26",
-      "updated_date": "2026-12-14",
+      "updated_date": "2026-12-18",
       "status": "ON TRACK",
       "url": "https://purchasing.idaho.gov/open-and-future-solicitations/",
       "details_url": "",
@@ -7562,7 +7612,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-156b2083067a80ae",
@@ -7612,7 +7662,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-10-17T04:49:12+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-c7a24273f51ffdb2",
@@ -7662,7 +7712,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-09-01T05:27:48+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-25963afd4da41f40",
@@ -7787,7 +7837,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-9fc3b07ba3c4bd4d",
@@ -7812,7 +7862,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-ece84c28040bbdb2",
@@ -7946,7 +7996,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-c1b151fd820fcecb",
@@ -7984,7 +8034,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-13fb81fd794589c8",
@@ -8014,7 +8064,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-9dd15215e401fe81",
@@ -8048,7 +8098,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-6571a37e9436757b",
@@ -8073,7 +8123,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-09-03T04:51:44+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-e273dfa1fc5b9f3e",
@@ -8148,7 +8198,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-b46eaa8d8c91f2cf",
@@ -8186,7 +8236,7 @@
         }
       ],
       "first_seen": "2026-10-27T22:28:57+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-2f386f2d766f124c",
@@ -8220,7 +8270,7 @@
         }
       ],
       "first_seen": "2026-09-04T16:31:44+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-d9e7943c950163d3",
@@ -8258,7 +8308,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-c54d7fe01729d237",
@@ -8283,7 +8333,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-f1f4e4019e7079b5",
@@ -8317,7 +8367,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-bebc272c904d4495",
@@ -8363,7 +8413,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-0ca21319885da431",
@@ -8405,7 +8455,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "dpw-result-57287eed474d6b3c",
@@ -8435,7 +8485,7 @@
         }
       ],
       "first_seen": "2026-08-26T18:59:38+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-f5a351fce50d3935",
@@ -8463,6 +8513,31 @@
       "last_seen": "2026-10-21T21:53:14+00:00"
     },
     {
+      "id": "idaho-purchasing-c8ace582c3bcb597",
+      "source": "Idaho Purchasing",
+      "title": "RFQ 1435 - ADM Lewiston Landscape & Snow Removal",
+      "agency": "ADM",
+      "description": "Post Date: 9/30/2026 Close Date: 10/16/2026 Award Date: 10/27/2026",
+      "location": "Idaho",
+      "stage": "AWARDED",
+      "solicitation_type": "RFQ",
+      "solicitation_number": "RFQ 1435",
+      "posted_date": "2026-09-10",
+      "open_date": "2026-09-10",
+      "due_date": "2026-11-24",
+      "updated_date": "2026-12-18",
+      "status": "COMPLETED",
+      "url": "https://purchasing.idaho.gov/open-and-future-solicitations/",
+      "details_url": "",
+      "contact": "",
+      "category": "OTHER",
+      "score": 25,
+      "estimated_value": null,
+      "bidders": [],
+      "first_seen": "2026-09-11T04:59:25+00:00",
+      "last_seen": "2026-12-19T00:40:40+00:00"
+    },
+    {
       "id": "idaho-purchasing-793e8e6abc1792bf",
       "source": "Idaho Purchasing",
       "title": "PADD - Cloud & Software Solutions",
@@ -8485,7 +8560,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-11-07T06:21:57+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-36659b0ae8a912a3",
@@ -8510,7 +8585,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-09-09T04:59:39+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-518dfb30b6f8f12a",
@@ -8535,7 +8610,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-e44ba8d18e00fcc0",
@@ -8560,7 +8635,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-6138e98f0db890c8",
@@ -8760,7 +8835,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     },
     {
       "id": "idaho-purchasing-755743771a907629",
@@ -9035,7 +9110,7 @@
       "estimated_value": null,
       "bidders": [],
       "first_seen": "2026-08-26T19:27:13+00:00",
-      "last_seen": "2026-12-18T18:31:48+00:00"
+      "last_seen": "2026-12-19T00:40:40+00:00"
     }
   ]
 }

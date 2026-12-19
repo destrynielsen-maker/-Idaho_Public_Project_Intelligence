@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:31:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:40:43 +0000</lastBuildDate>
     <item>
       <title>[54] Veterans Hone Expansion and Remodel, Idaho Division of Veterans Services, Lewiston, Idaho</title>
       <link>https://dpw.idaho.gov/construction/</link>
@@ -126,6 +126,13 @@
       <description>Agency: Idaho Division of Public Works | Stage: OPEN_BID | Type: CONSTRUCTION_BID | Due: 2026-12-03 | Location: &lt;br&gt;Electrical Service Contracts, State of Idaho, Southwest Region Electrical Project Manual</description>
       <guid isPermaLink="false">dpw-67cca3b071cb2185</guid>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[75] City of Boise SSFA Planning and Demonstration: Fairview Avenue Safe Mobility Demonstration Project</title>
+      <link>https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=CityofBoise</link>
+      <description>Agency: City of Boise | Stage: OPEN_BID | Type: RFQ | Due: 2027-01-27 | Location: Boise, Idaho&lt;br&gt;Open The City of Boise is seeking a qualified consultant to support the Fairview Avenue Safe Mobility Demonstration Project, funded through the Federal Highway Administration's (FHWA) Safe Streets and Road</description>
+      <guid isPermaLink="false">boise-399b09962aa522a3</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[78] Boise Cemetery Expansion, Idaho Department of Veteran Services, Boise, Idaho</title>

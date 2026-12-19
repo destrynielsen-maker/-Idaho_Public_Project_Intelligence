@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:31:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:40:43 +0000</lastBuildDate>
     <item>
       <title>[25] RFP 717 - IDFG Website Rebuild</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
@@ -170,6 +170,13 @@
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>[25] RFQ 1435 - ADM Lewiston Landscape &amp; Snow Removal</title>
+      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
+      <description>Agency: ADM | Stage: AWARDED | Type: RFQ | Due: 2026-11-24 | Location: Idaho&lt;br&gt;Post Date: 9/30/2026 Close Date: 10/16/2026 Award Date: 10/27/2026</description>
+      <guid isPermaLink="false">idaho-purchasing-c8ace582c3bcb597</guid>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[25] ITB 1223 - ISHS Stricker Landscape &amp; Lawncare Maintenance</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
       <description>Agency: ISHS | Stage: AWARDED | Type: ITB | Due: 2027-02-01 | Location: Idaho&lt;br&gt;Posted Date: 05/19/2026 Closed Date: 06/25/2026 Awarded Date: 08/25/2026</description>
@@ -317,13 +324,6 @@
       <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[40] RFQ 1435 - ADM Lewiston Landscape &amp; Snow Removal</title>
-      <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: ADM | Stage: UPCOMING | Type: RFQ | Due: 2026-11-24 | Location: Idaho&lt;br&gt;Post Date: 9/30/2026 Close Date: 10/16/2026 Award Date: 10/27/2026</description>
-      <guid isPermaLink="false">idaho-purchasing-c8ace582c3bcb597</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[40] PADD - Terex Aerial work-platforms and digger derricks, advanced mixers</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
       <description>Agency: ITD | Stage: UPCOMING | Type: FUTURE_SOLICITATION | Due: 2026-11-24 | Location: Idaho&lt;br&gt;Anticipated Award Date: 11/24/2026</description>
@@ -424,7 +424,7 @@
     <item>
       <title>[40] ITB 1458 - IDFG Semi-Truck Cab &amp; Chassis</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: IDFG | Stage: UPCOMING | Type: ITB | Due: 2027-01-28 | Location: Idaho&lt;br&gt;Post Date: 11/30/2026 Anticipated Close Date: 12/31/2026 Anticipated Award Date: 01/10/2027</description>
+      <description>Agency: IDFG | Stage: UPCOMING | Type: ITB | Due: 2027-01-28 | Location: Idaho&lt;br&gt;Post Date: 11/30/2026 Anticipated Close Date: 12/28/2026 Anticipated Award Date: 01/10/2027</description>
       <guid isPermaLink="false">idaho-purchasing-2fdfe3835c2fd3af</guid>
       <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
     </item>
@@ -508,7 +508,7 @@
     <item>
       <title>[44] RFQ 1477 - IDOL Parking Enforcement</title>
       <link>https://purchasing.idaho.gov/open-and-future-solicitations/</link>
-      <description>Agency: LABOR | Stage: UPCOMING | Type: RFQ | Due: 2027-01-08 | Location: Idaho&lt;br&gt;Anticipated Post Date: 12/01/2026 Anticipated Close Date: 12/15/2026 Anticipated Award Date: 12/26/2026</description>
+      <description>Agency: LABOR | Stage: UPCOMING | Type: RFQ | Due: 2027-01-08 | Location: Idaho&lt;br&gt;Post Date: 11/30/2026 Close Date: 12/14/2026 Anticipated Award Date: 12/23/2026</description>
       <guid isPermaLink="false">idaho-purchasing-e0eb480316ef8d93</guid>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
     </item>
